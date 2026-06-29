@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1455
+seq: 1455
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 天文會通黑雲氣入司怪妖言惑人心白氣入之為兵變
+  hash: sha256:b1cb2e2cb8a6fbae23d7161868c72d275f5a3d78cbb91cf7aed7edd0e1c0a9b2
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:729ffafe07c68939fa10d3b2b9b5bbbb47a6dc0a1777ca60917f1e4de0c05a26

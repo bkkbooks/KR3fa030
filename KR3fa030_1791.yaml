@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1791
+seq: 1791
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 衝情第四衝情庚辛主之用本日支辰所衝按以庚辛主十二支故為庚子湯宮辛丑陰宮見前納音又按六情圖內子原為貪狼午原為亷貞令用所衝則子衝午故子為亷貞稈衝子故午為貪狼餘倣此
+  hash: sha256:0db5f93cf4d23e3d61a64c401461fe50f0d5fd018b725b266b4b10e4ac9e8e7b
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:e7495ad998b5dfd96ed08423eb5f588366212787ba1f5aa5acd56a9ecb8f190b

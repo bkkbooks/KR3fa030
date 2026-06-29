@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/225
+seq: 225
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 翼宿翼二十二星大難識上五下五橫著行中心六個恰似張更有六星在何處三三相連張畔附必若不能分處所更請向前看野取五個黑星翼下頭欲知名字是東甌宋史天文志云東甌五星晉志在二十八宿之外乾象新書屬張宿武密書屬翼宿與步天歌合按步天歌翼宿經星凡二座二十七星今圖無東甌五星止翼宿一座二十二星宋史與步天文歌合
+  hash: sha256:8a922ea7f51a84f9cc577f1e5fb70023d750760f57504622ba83f86bb3fb6d82
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:18a357d4040795bd29d09b763841e36d18708bb3365af9622acb2d621e47cc54

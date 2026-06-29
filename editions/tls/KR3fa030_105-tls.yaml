@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/105
+seq: 105
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 午圈上為天頂中為地平南北極持其兩端中分之為赤道南北各取二十四度作黃道線與赤道交於中心其交即春秋分而赤道即春秋分日行之軌又依春秋分前後各節氣日距赤道南北緯度與赤道平等作距等圈即各節氣日行之軌並赤道而為七衡又依月道與黃道交於春秋分於夏至北冬至南各取六度作白道線亦與赤道平等作距等圈則月當半交時內衡之北外衡之南又有二道為月行南北極至之軌則日月之行有冬有夏並中影之高下出入之時刻皆可見馬七衡之名僅見隋志周髀雖存學者多不讀故具詳其説以偹泰考
+  hash: sha256:df33bb6331e07efa3e44552cae601e1a02d14db26a71dc52c4ea5d130a560dea
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:bf664c513a7b526bf96a31b4750340ec6b5dbfff5bde47aa90c57a2fb670048c

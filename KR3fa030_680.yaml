@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/680
+seq: 680
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 水大理御史官死荊州占曰刑獄事大興流星兒辰星天子令行一曰大水至水官憂流星入辰星天下大水御史獄官多死流星犯辰星辰星失光外邦有使至論得失欲行直言
+  hash: sha256:7a356b7572622dab05398a17f73fdf2ed8f61bd4bda66155f2c254d69ea2586f
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:639801a0444e8a6a4948f9e6cfdd8f46fb896250cb8f074dc82cd56eea0626e9

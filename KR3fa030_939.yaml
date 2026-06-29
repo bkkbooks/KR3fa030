@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/939
+seq: 939
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 天文會通彗星犯頓頑則冤獄加善良亦曰曲法及人星孛於頓頑則大獄四起執法者用私情客星犯頓頑臣下失刑善良受辱流星出入頓頑天文會通蒼白氣掩頓頑有冤獄光觸若火炸有獄死貴人雲氣出入頓頑天文會通蒼白氣掩頓頑天下刑獄煩赤氣掩之囹圄防火災
+  hash: sha256:136c5c182c0eaf524d98ede5a19de4680a674d7fd57024b820cb7742861f9dde
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:a649dee5c148e3d256125ba7e5d68ae44a84f2301c6d113bc719ee9db8b3c101

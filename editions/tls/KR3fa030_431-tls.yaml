@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/431
+seq: 431
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 日食四時占觀象玩占日春蝕甘氏曰有女䘮乙巳占曰年大凶日夏蝕甘氏曰諸候多死一日無年日秋蝕甘氏曰有兵乙巳占曰有兵戰日冬蝕甘氏曰相死乙巳占曰多死丧甘氏曰日食春丙丁夏庚辛秋壬冬甲乙日皆為相死春庚辛夏壬癸秋丙丁冬戊巳日皆為悖逆日夏食陽為南國陰為北國是為禍國
+  hash: sha256:7955a8b204649fa880713e82de42ba219953922a875ce1d66b2b1cde03ffac6a
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:0dd9cb1c5c6f31451c6b8b5919e37627a71898bb26c7e8934497ba9b1eaf39eb

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/2690
+seq: 2690
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 風占考
+  hash: sha256:c3cd80b4ca4c904d5a6a54bb26f48e22e6d77fc9eebcefa5517a827429484069
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:89709a3fb4a63daa2ca8437b7f62a488fa24741dd5348e379b31e65453f9358f

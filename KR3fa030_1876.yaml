@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1876
+seq: 1876
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 移日不動者其憂深此氣以戊巳日見者君惡之白雲氣極天南北陣國有憂雲如匹帛西南行其國分君長有憂雲氣如日月暈赤色其國有兵青白色其國大水氣上豐下殺有若木皮春黃夏白四季黑秋青冬赤是謂亂國之氣黃黑雲数道皆如匹布貫日其間道有白雲如魚鱗者有刺客雲如巨魚疾行中天其色蒼黑有大風大水災雲如人相偮兵起民流雲氣如牛車相隨有火水雲溷溷如土色土功與赤雲如牛無角三日有大雨不雨不出三十日北夷兵起
+  hash: sha256:7860c6c35ffa76747314e8fbd49f72b20505b773332a67939317b56cf29afd56
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:2740fb5e0077ca91facd2c4343d87949ab008a06049ce1c58e10bc44fc8a2966

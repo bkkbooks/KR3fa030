@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/449
+seq: 449
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 觀象玩占癸卯日蝕有蟲一日外國伐主甲辰日觀象玩占甲辰日蝕有水乙巳日觀象玩占乙巳日蝕諸侯上侵以自益近臣盜竊以為積東國起兵丙午日觀象玩占丙午日蝕大旱在南方一日民多流亡丁未日觀象玩占丁未日蝕有蟲地震戊申日觀象玩占戊申日蝕有小水地動諸侯爭巳酉日觀象玩占巳酉日蝕西夷有弒君有大兵西行庚戍日觀象玩占庚戍日蝕有小旱一日臣下相侵辛亥日觀象玩占辛亥日蝕有蟲害一曰臣有憂壬子日觀象玩占壬子日蝕同姓諸侯任政者不臣一日女主憂
+  hash: sha256:6c9886aafb9321469c5d036289fa9ef584a5d7f8295e3af91dc1f3878c9a3fbb
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:a8f4e55de29fe89a8c52f79e4bc780de857f9ab434de4180d73791336dcd28a6

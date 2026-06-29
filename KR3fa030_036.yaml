@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/36
+seq: 36
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 卷七十九雪占考卷八十霧占考露占考霜占考氷占考
+  hash: sha256:0ca703b657d07fba57c91043bd794b8b807fcd45722e10a3c25998faed109d5e
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:f157797c135d1a66899f3abfb21ddf8f4f623c64c233e92f4e9bd107e1e90afa

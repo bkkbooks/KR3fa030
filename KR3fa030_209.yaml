@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/209
+seq: 209
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 參宿參總是七星觜相侵兩肩雙足三為心伐有三星足裏深玉井四星右足陰屏星兩齊扇井南禁軍井四星屏工吟左足下四天而臨而下一物天屎沉宋史天文志云步天歌玉井軍井而各四星屏二星天屎一星俱屬參宿晉志玉井參左足武密書屬觜乾象新書屬畢軍井晉志在玉井南武密亦屬觜乾象新收亦屬畢唐開元遊儀在玉進開南屏而天屎晉志皆不載隋志屏在玉井南開元遊儀在觜隋志而在屏東屎在而南乾象新書皆屬參與步天歌互有不合
+  hash: sha256:4a41dae54b5cf75981a9fe7d2e2a48a63bebd2b4bb8454ebd4e9082aa56bc9c8
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:c83246c35aea18100a8836d97339f849b637b2a3d8de10538f448d360fa56195

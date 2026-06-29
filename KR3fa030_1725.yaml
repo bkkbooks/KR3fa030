@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1725
+seq: 1725
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 觀象玩占右隋志所載五客星其國皇星與妖星國皇名同而状異周伯星與瑞星周伯名状皆同而占異今並存之按晋志客星老子周伯王蓬絮三星外又有盜星種陵天狗女帛四星隋志則周伯老子王蓬絮三星外有國皇溫星二星而盜星積陵天狗女帛四星則入於妖星玩占本隋志今縱之
+  hash: sha256:b8df32298bc97dd86c28fb982d024c6b48e6011eab1dc7b9bdbde3201af96ad7
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:f63417442686e45c65c7c641719f7f19dadea539047633a30f05bdad6d6683ca

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1639
+seq: 1639
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 按車門噐府土司空三座宋史載在軫宿晋志隋志載在二十八宿外儀象志及儀象考成俱無
+  hash: sha256:decb0b3a3b1add251f3ebd4bff5ff36acd3a9d6b61e3c54df8595ca728d457a3
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:fb0b4b12d036f111f85f899f92c14c46c8a7a42795538321525a52a5aa5ac1e7

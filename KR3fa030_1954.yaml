@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1954
+seq: 1954
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 冰占禮記月令孟冬之月水始冰仲冬之月冰益壯季冬之月冰方盛水澤腹堅行夏令冰凍消釋開元占地鏡曰水以春冰有兵其崴不成水夏冰兵將起大饑民流秋冰下臣憂大兵起又説水三月至八月忽有冰者大兵丧又曰水冬不冰饑兵觀象玩占冰者太陰之精至柔而為剛陰極而生陽也當冰而不冰者政失之舒也未當冰而冰與當釋而不釋者政失之急也故春秋書無冰皆為國君失政權稱於下之應京房曰夏水冰其國君疾病五榖不成有大兵水冬不冰有疾疫春冰下大臣死民疫秋禾不成秋冰下人憂兵起
+  hash: sha256:1426507e8b8a46001221a3cb350a2ebcb792d57e4960b396bd16d93782e8fc8b
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:f47cbb6b55848f62fc1de6bfbd2685cd687b8228e9cb170dc7eef99ed0138a9b

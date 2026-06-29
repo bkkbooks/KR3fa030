@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/303
+seq: 303
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 分野十二國分野圖
+  hash: sha256:556d24e049050de235e8af62a82150db2b2e633452db234a1d7ee25d53201a65
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:b44af510c4eac8f2ed27ed3afa53c1ff27f3c9c2dda57b4de5883db27efd5b47

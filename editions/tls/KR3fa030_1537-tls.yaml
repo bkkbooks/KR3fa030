@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1537
+seq: 1537
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 按水府四星第一星在黃道南九度弱第二星在黃道南九度強惟金星及犯之第三星四星在黃道南七度強惟火金二星及犯之餘不及犯彗孛客星見水府宋史天文志客星入天下大水天文會通彗孛掃水府掩星不見河海有暴水溢糴貴民飢星孛水府水官以失職坐法客星入水府河決流星出入水府宋史天文志流星入色青所主之邑大水赤為旱天文會通流星出水府色青白所之邑大水色黃赤所之邑大旱雲氣出入水府天文會通黑雲氣入水府大水白雲氣入之民以水荒為盗黃雲氣出水府則水官以職受賞
+  hash: sha256:1ac401502a2f6d08feddd6f1e355da8d81b35945352adafedfa51b2c33739adc
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:2fb05ac1d167c2d387d73a5cc60d4eca1d67e0c459f1aea08a93851e7ab1bbce

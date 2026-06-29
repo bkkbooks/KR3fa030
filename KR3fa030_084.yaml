@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/84
+seq: 84
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 日月行道五星伏見五星視行晦朔弦望交食淩犯
+  hash: sha256:66c238acbead5065f97ad5220abb695612c4bc6966ca9e35f9ec4fc486fc9431
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:c2f14c638d096bdca5da3e7e776c3d71598e89adb6f0db2d32e7d8fde32fdd81

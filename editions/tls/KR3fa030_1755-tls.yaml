@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1755
+seq: 1755
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 支德子德在巳丑德在午寅德在未卯德在申辰德在酉巳德在戌午德在亥示德在子申德在丑酉德在寅戍德在卯亥德在辰以次順行前五辰是也歲月日時同
+  hash: sha256:92f71cba85ca55795cc586b8a03779d29f21b8e06162e268b719631ed39e2248
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:f1142cc71a82c7e191a3575e6c1c2e9102aa321ea8bf7d5ee9c1cb1da38ce845

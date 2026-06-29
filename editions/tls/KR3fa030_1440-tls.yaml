@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1440
+seq: 1440
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星皆不及犯彗孛客星見天園天文會通彗孛出天園其國人主憂兵變星孛天園其野百榖不成大荒兵起客星犯天園歲多飢饉人有菜色流星出入天園天文會通流星出天園其國多飢民雲氣出入天園宋史天文志白雲氣犯天園兵起天文會通蒼白雲氣入天園積十日以上為兵起黑雲氣入之為歲㐫瓜菜果襟不熟
+  hash: sha256:14a84c94c12cf4e988bab9643844f7c0b08a2b196b8b3af106ef240d4be8ebb0
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:e88360a87123a2956a370f54809b074bcb228916b6856df836e963111b628dd6

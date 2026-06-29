@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/157
+seq: 157
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 亢宿亢四星恰似彎弓狀大角一星直上明折威七子亢下橫大角左右攝提星三三相似如鼎形折威下左頓頑星兩箇斜安黃色積頑下二星號陽門色若頑直下存宋史天文志云步天歌大角一星折威七星左右攝提總六星頑陽門各二星俱屬亢宿而晉志以大角攝提屬太微垣折威頑在二十八宿之外陽門見於隋志而晉史不載武密書以攝提折威陽門皆屬角亢乾象新書以右攝提屬角在攝提屬亢餘與武密書同景祐測驗乃以大角揶提頑陽門皆屬於亢其說不同按步天歌亢宿經星凡七座二十二星令圖與步天歌
+  hash: sha256:597649d121806db08fb1eec3937ab48b39a7cca4a326d4847c1ad6bddedb1b11
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:750b57bf4b3ea3a8e9d232021c80e6fc22f8b0a334c9f43254ebaa196538a530

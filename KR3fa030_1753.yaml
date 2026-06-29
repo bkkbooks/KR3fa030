@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1753
+seq: 1753
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 德合刑殺五音六情諸例千德甲丙戊庚壬屬陽陽德自處故甲德在甲丙德在丙苡德在戊庚德在庚壬德在壬乙丁巳辛癸屬陰取所合陽干為德故乙德在庚丁德在壬已德在甲辛德在丙癸德在戊
+  hash: sha256:c856333c194c6698d1f8d26e3f81351ff6b8ca971b971b06fefdeb69a54d4962
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:774c96184c454d03c95d9273c2a7721d0034a556ca9bd70f12ec5ecb470ae429

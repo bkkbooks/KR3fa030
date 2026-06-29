@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/149
+seq: 149
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 不同按步天歌太微垣所屬經星凡二十座積七十八星今圖與步天歌同宋史星數亦同其座數十九比步天歌少一座而又將垣牆內之執法另為一座則是少二座蓋亦除垣牆不計也至云晉志所載少微長垣屬天市垣與紫微太尊等星義同天市垣
+  hash: sha256:76ff4d1b78121b20405689a7c24d2665e991988e785c326b1612a6eca8d25f59
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:089ff56f552a72b823868179020e2e8965cb0830a66b4151de26d1158f9222ce

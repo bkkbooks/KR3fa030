@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1329
+seq: 1329
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 按天庾三星其最北一星亦在黃道南三十九度月五星皆不及犯彗孛客星見天庾天文會通彗掃天庾百姓憂饑星孛天庾國用散天下因糧用兵彗孛干犯天庾蟲食倉粟腐壞客星犯守天庾倉廩空虗流星出入天庾天文會通流星入犯天庾五榖不登倉庫官災雲氣出入天庾天文會通黑雲氣入天庾歲㐫白氣入天庾糴貴黃氣入之倉廩實府庫充青黃氣入之時和歲豐天下富有
+  hash: sha256:f2aed16dda48ef5fc648aea5adae862e3e7e53e71af8df76eacf2cce268e32ec
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:163e49f545e39335f10463c6895656379188536e150fe9e528fb24be0ab9b1a6

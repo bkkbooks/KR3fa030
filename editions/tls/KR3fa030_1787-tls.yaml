@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1787
+seq: 1787
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 合情第二合情丙丁主之用本日支辰所合按以丙丁主十二支故為丙子陽羽丁丑陰羽見前納音人按六情圖內于原為貪狼丑原為公正今用本日支辰所合則子與丑合故子日為公正丑日為貪狼寅原為亷貞亥原為陰賊而寅與亥合故寅日為陰賊亥日為亷貞錜倣此
+  hash: sha256:9a13d16af95f85c4a426bda56398868cb95bb522384ac265489d34d35a7cb127
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:b1beaae3b750f1e044aa891f674e0a668c42384f1365e302de185d20b742315d

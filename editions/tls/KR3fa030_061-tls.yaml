@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/61
+seq: 61
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 經緯度赤道經緯圖黃道經緯圖
+  hash: sha256:7e1fb849aa05fd83e37d3466ca079171d97b3b156a15732fd0cf5eeba9048b37
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:880abd15d725d8c9bf2a28e4225e28dfa0c8bdb20dc7f8b55f47201c4056ff37

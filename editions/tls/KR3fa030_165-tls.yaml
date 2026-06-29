@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/165
+seq: 165
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 及乾象新書分屬房心與亢宿左右攝提義同心宿心三星中央色最深下頭積卒共十二三三相聚心下是宋史天文志云步天歌積卒二二星屬心晉志在二十八宿之外唐武密書與步天與合乾象新書乃以積卒屬房心宿為不同今兩存其說按步天歌心宿經星凡二座積十五星今圓積卒少十星計二座五星宋史與步天歌同其云積座晉志在二十八宿之外與角宿庫樓等星義同乾象新書以積卒屬房蓋以其相比連也應從步天歌
+  hash: sha256:462d524300d4d7d5e2f083a0961c1de6f088d3c48d6d917739a63cc452f00bf6
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:9094b7fd2ca6063d9d544e6eb08aebc6d86b52243be9738d0badc9c776b69c24

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1613
+seq: 1613
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 疋練竟天抵觸張宿其野有更王黑雲氣徘徊且散其分水災出入環繞其下君長防刺客天廟宋史天文志天廟十四星在張宿南天子祖廟也明則吉微細其所有兵軍食不通觀象玩占天廟十四星均明則吉微暗失常則有白衣之會又曰天廟星色黃潤則吉蒼白有憂青黑則憂在宮中天文會通天廟十四星主東越三夷星明潤則國祚昌明大出怒角則宗廟有憂按天廟宋史載在張宿晋志隋志載在二十八宿外儀象志及儀象考成俱無
+  hash: sha256:138ffc80040fa1d1303fd49c6a267b78fcea56903cbbdeb23831265f72bd415f
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:2d7f151b67d2454ebfbb66bdc0fc5f9e5b4e03404095d6a0a61b7c002eb69044

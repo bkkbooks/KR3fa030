@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/215
+seq: 215
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 鬼宿鬼四星冊方似未櫃中央臼者積屍氣鬼上四星是權位天狗七星鬼下是外廚六間柳星次天社六星弧東𠋣社東一星名天記宋史天文志云晉志權四星屬天市垣天狗七星在七星北武密以天狗屬牛宿又屬與鬼乾象新書屬井外廚六星晉志在桞宿南武密書亦屬栁乾象新書與步天歌皆屬與鬼天紀一星武密書及乾象新書皆屬栁惟步天歌屬鬼宿天社六星武密屬井又屬鬼乾象新書以西一星屬井中一星屬鬼末一星屬栁今從步天歌以諸星俱屬與鬼而備存衆説
+  hash: sha256:a4d76ba935b0ed33742e5ece30be9931b15d7d01e3735faf1beb8fceda15c91b
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:482fef7e603c9d538ad43b36b6435d3e827ec8071a7b7d70b14522985cb5607a

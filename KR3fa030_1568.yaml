@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1568
+seq: 1568
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 彗孛客星見天社宋史天文志客星入有祀事於國內出則有祀事於國外觀象玩占彗孛出天社若犯入之除舊布新天文會通彗孛犯守天社天下亂客星干犯天社有外奸竊國柄流星出入天社天文會通流星抵觸天社夷狄遺使入境雲氣出入天社天文會通黑雲氣出天社有坐法大臣白雲氣入之有兵變黃雲氣入之有喜
+  hash: sha256:660ea20bbd7de72dd01e817dc332f5ee02f632ec53c0a41bdba067ed16261a5f
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:f7faeda6a5b30767bad1030e2f15f7a9ca64d2cbea5057a81907dce7fbb5258e

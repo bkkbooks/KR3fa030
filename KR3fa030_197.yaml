@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/197
+seq: 197
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 婁宿婁三星不勻近一頭左更右更烏夾婁天倉六個婁下頭天𢈔三星倉東腳婁上十一將軍侯宋史天文志云晉志天倉天𢈔在二十八宿之外天大將軍屬天市垣左更右更惟隋志有之乾象新書以天倉屬奎武密亦屬奎又屬婁步天歌皆屬婁宿按步天歌婁宿經星凡六座三十三星今圖與步天歌同宋史亦同其云晉志天倉天𢈔在二十八宿之外天大將軍屬天市垣與角宿庫樓紫微垣太尊等星義同左右更隋志有晉志無與天市垣市樓等星義同又按天倉在奎婁之下乾象新書以之屬奎武密屬奎婁亦自有之因應
+  hash: sha256:854bc29a0711eb9960075ab96cde0b00ea0b20ae390df8c2e3f515b5068bfae7
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:dfce07dbd92a6135dc814beb3666f4585fe37ee5f80c5091ec7b409c3db247eb

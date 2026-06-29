@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/8
+seq: 8
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 月占卷十二月食占卷十三五星占卷十四歲星占卷十五熒惑占卷十六
+  hash: sha256:67a6946fb8d9e78e3d36e9b975e3093a505456b2407aecb567f89bf677779dd4
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:b9a58efcfd25968150ef47586593ae0d3f8bf7ef18c777224a3a143785fade39

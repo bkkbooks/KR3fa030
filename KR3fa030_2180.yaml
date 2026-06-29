@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/2180
+seq: 2180
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 五星占考
+  hash: sha256:a75049f5418e17a50f20812fcd00760d20b6f77cdb6e898eee3d614667034519
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:b53818eb226af6a1a242e72db9470914c1605924c1a3aeb7fbf9f0eaf5cb9dfe

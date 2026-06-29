@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/59
+seq: 59
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 最大者水星三度半強金星九度其每年交行一分有竒是故月五星出入黃道之南北其經緯皆以黃道為宗其時刻皆以赤道為凖故黃赤二道為天文本也
+  hash: sha256:fd182b86045cf0f14873717f000b6be8a1837c945103b99e6b50e3872b1e9a47
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:97a5e0d8376a98195669d81a4d8b2f4d4967d166e54a5a50020c47388197a2f9

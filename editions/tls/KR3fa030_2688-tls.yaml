@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/2688
+seq: 2688
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 大如椀色赤黃光照地起天棓西北行入紫微垣過少宰入鈎陳尾迹炸散為白雲愍帝崇禎六年九月丁未太康縣星隕為石十二月已夘星隕有聲如雷光竟天九年六月丙子有流星大如斗色赤芒耀数十丈聲如雷十二年四月有星隕於鳳翔不及地旋轉如冶金良乆漸高飛去照数十里十五年夏星流如織十七年三月已丑朔有星隕於御河營頭畫隕聲如雷
+  hash: sha256:a00d59632be819247a29ca929c4271fd9b5195fd1e3e65f11e8c879a1c7f9cbe
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:afe09517a048a2ae6ef0c4cd08fbc12e96107ad06523468d2d078dfc559917dc

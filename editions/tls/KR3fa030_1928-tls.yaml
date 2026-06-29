@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1928
+seq: 1928
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 雪占霰占附
+  hash: sha256:13ad915fbf41645c6258b130b9dcd4d7a915e0e320b405b83d5d875a0ee54b6b
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:5055663a28debdcf5c5b31c0e74adf6e6d35c1a860f1327c35e27da5b147e20a

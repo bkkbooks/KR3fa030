@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/2024
+seq: 2024
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 寧宗慶元二年六月辛未台州黃岩縣大雨水有山自從五十里餘聲如雷草木塚墓皆如初而故址為淵潭時臨海縣清潭山亦自移嘉泰二年七月丁未閩建安縣山摧民廬之壓者六十餘家嘉定六年六月丙子浙淳安縣長樂鄉山摧水湧近水沴土也八年五月行都久不雨百川皆竭淮甸亦如之
+  hash: sha256:9a030c98f27d1fd34dcb5d4d0b08ba9bb5cba08234bf640235826163971cb657
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:d886043998eb00fb92f25b404c7ebaef2201fd5527eac76439265d62e202e432

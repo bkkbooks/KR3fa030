@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/2207
+seq: 2207
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 色有丧是歲臨安大火三日乃息嘉定二年六月甲申月行奄填星是為月蝕填星占月犯填星則其地下犯上又曰凡有蝕五星其分有災於是李元礪反於彬州連破數縣十月乙丑月掩食熒惑占月食火星其地亂
+  hash: sha256:95de9cc569e643e71d747591b1f9346f4cdf31688fa296cba527de29919d2f26
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:445fcbb3b36af6912d01d28e6915c1a6bac59f4d830e2c0aa0cf8d93fd2be391

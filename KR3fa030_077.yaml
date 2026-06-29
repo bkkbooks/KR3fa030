@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/77
+seq: 77
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 天漢全圖
+  hash: sha256:974e7218dd7e991c3a8cfddd31ee7738a62e46ea8d2467b192f4b2d9384e1630
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:afd798942fc41124b83c42f05cdefd6d8006b9385b42b5b50c19eb631dd34ce0

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/147
+seq: 147
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 太微垣上元天庭太微宮昭昭列象布蒼穹端門只是門之中左執法門西東門左皂衣一謁者以次即是烏三公三黑九卿公背旁五黑諸侯卿後行四箇門西主軒屏五帝內座於中正幸臣太子並從官烏列帝後從東定郎將虎賁居左右常陳郎位居其後常陳七星不相誤郎位陳東一十五兩面宮垣十星布左右執法是其數宮外明堂布政宮三箇靈臺候雲雨少㣲四星西南隅長垣雙雙㣲西居北門西外接三臺與垣相對無兵災宋史天文志云上元太微宮常星一十九座積數七十有八而晉志所載少微長垣各四星屬天市垣與步天歌
+  hash: sha256:f940f00c9e2b474d838e65afddc9adc16b2b6b7fa0420c98dcc400948f3a0cbe
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:337a33b79df15e699fa718be30e35e1db7deaf36e22335915f157668cfe3e4f6

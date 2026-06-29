@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/420
+seq: 420
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 管窺輯要日暈無光君失道夏專刑分威日不光也白氣射暈所向軍敗三日內避之言若無兵敵將軍改移之兆日關者別有假象共日體相凌離而復合合而又離日魄失光乍明乍暗為日關關者兩侵之象赤雲截日大如杵軍在外萬人死氣如箭射向日下軍出三秋日始出有雲如車張蓋則必雨矣二白雲扶日國憂兵起赤雲如鳥夾日而飛主君憂君聖臣賢天下心順則氣如龍鳳龜鶴形環而抱之也
+  hash: sha256:22bd02f1e6b58828ab32f4e97b91d776cb3c637df292b0329c423346571ca48e
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:2d73cdb418917f21f6516e8f81b8c50edaaa94900e76c6c416688713238a1bfd

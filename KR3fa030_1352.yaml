@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1352
+seq: 1352
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 流星出入積水天廩會通流星出積水有水患雲氣出入積水天文會通黑雲氣入積水江河溢糴貴白氣之有水宼
+  hash: sha256:336e2d1d7d7c47ff411340f343e0b8c203a0575414078919cf26f3edb63a3fa6
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:c40d2bca586cc2e2d5e2baba8bfb5a64555cf7a1c36ae5cc891f2aa7bf75a0ca

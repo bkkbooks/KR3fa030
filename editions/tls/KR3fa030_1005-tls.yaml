@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1005
+seq: 1005
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 謀流星出入日星天文會通流星抵觸日星外國入宼流星出入使也色賁黑人君有憂色黃白人君有喜雲氣出入日星天文會通黑雲氣干犯日星其野有兵丧白雲氣入之兵起黃雲氣覆日星天子德施于民天下安餘色皆凶從官宋史天文志從官二星在房宿西南主疾病巫醫明大則巫者擅權按從官二星其北一星亦在黃道南十三度月五星皆不及犯彗孛客星見從官宋史天文志彗孛犯從官巫臣作亂天文會通彗孛犯從官巫醫通外奸有匿謀客星乘守從官巫醫干政流星出入從官天文會通流星掩從官醫廴之官失勢雲氣出入從官宋史天文志雲氣犯從宮黑為巫人戮黃則受爵
+  hash: sha256:99e2481a74b8a52eab82a4aea19152fbccf6667ff975ef4895be30abdec3c8c0
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:c0ccfbd952241cd8ca32734f87c2d5bcfd9b680a5e12d6e2fce4c44d3a1f1631

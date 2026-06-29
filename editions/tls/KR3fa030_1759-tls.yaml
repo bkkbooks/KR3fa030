@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1759
+seq: 1759
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 三合亥卯未合木局寅午戌合火局巳酉丑合金局申子辰合水局
+  hash: sha256:67900d70344792af38855bd6f533d1d591f68bd9eec0301269f3857a4e412d54
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:690606bc40ab1fd4b399b8f48e5752547d10578635df835f0bdf074a83552d4b

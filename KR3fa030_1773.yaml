@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1773
+seq: 1773
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 干刑甲刑戊乙刑巳丙刑庚丁刑辛戊刑壬巳刑癸庚刑甲辛刑乙壬刑丙癸刑丁
+  hash: sha256:9906c64300f4b050ad6b87e1f578471b99bc6a12218082520519f034fbc80963
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:5956d71929f72a845f64cabac0ae34694f5eaf0b51f842666f4e61e2ea9f0843

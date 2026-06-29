@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/437
+seq: 437
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 武密曰人畜俱疫管窺輯要畜疫及蝗蟲十二月日食觀象玩占京房曰其下有兵石氏曰榖貴牛死陳卓曰貴趙大凶武密曰水災夏麥不收管窺輯要小兒死損麥
+  hash: sha256:431e9bb655705ff391340c69323b329357fcae8739a51f7f90c0389144463a29
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:7dad427bae12487eb9b394f85412783e3f9e01955a0b08684b164d6a59746567

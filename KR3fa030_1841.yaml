@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1841
+seq: 1841
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 也一云既吹一日南風必還一日北風報荅也二説俱應諺云西南早到晏弗動草言早有此風向晚必靜諺云南風尾北風頭言南風愈吹愈急北風初起便大春南夏北有風必雨冬天南風三雨日必有雪
+  hash: sha256:ec8a965fb2d36d08f5978cf5874d777c080c371fc35f38ea9227f5c2ac34508d
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:fbf5be6e026ab3d80511821d3d5fa24221c352f711a5ee247a727308ffea5b49

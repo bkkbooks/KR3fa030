@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/2026
+seq: 2026
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 日占考
+  hash: sha256:a05cb2efd032d51c61fe67b663c88383bbcf60e19df73379bf7c1260772cd054
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:b072e4883f59995644abd6d59860ea81caabc3d31f7d22dd07a1f66602367829

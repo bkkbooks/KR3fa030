@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1602
+seq: 1602
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 內平宋史天文志內平四星在三臺南一曰在中臺南執法平罪之官明則刑罰平觀象玩占內平星微暗則獄不理天文會通內平四星在軒轅北主平刑斷獄按內平四星其最南一星亦在黃道北十八度半月五星皆不及犯彗孛客星見內平天文會通彗孛干犯內平主大臣以家事下獄坐罪一曰刑獄之官憂客星干犯內平大臣下獄內平色黃遇赦餘色凶流星出入內平天文會通流星抵觸內平天子遺使治獄雲氣出入內平天文會通黑雲氣干犯內平執法者憂黃雲氣犯之刑法之官受賞
+  hash: sha256:04e7b3eda962f5f0ed896442fb62cc18d3349669e53933e464cabf3d93e70ba0
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:50a2fa85bfeadf5534f9209c83cf49eded3d0e8b3153f0655e6d58a1faa0eb30

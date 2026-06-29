@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1779
+seq: 1779
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 十二支属五音子陽宮土主帝王廿陽徵火主旱火災宮寺口舌寅陽徵火主旱火烽燧卯陽羽水主雨霖水霧辰陽商金主大將軍吏士巳陽角木主疾病憂患午陰宮土主后妃未陰徵火主疫人土功蜚蟲詔誥書旱申陰徵火主缷驛尉侯旱火酉陰羽水主霜雪雷電沉陰電戌陰商金主小將兵刃亥陰商木主死丧哭泣
+  hash: sha256:9d032ac327cdde1cffedd7c432266e7d24584c600565f4746f14e598517beb7d
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:9fa196b621fc7e3c61cbc1e1220861dc63aa725d27f47b5e3f9fb64b08e73b4d

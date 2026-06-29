@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1648
+seq: 1648
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 瑞星占
+  hash: sha256:bb797c1a97b3de698f70c19143359a7a6e13a9e387326e162a93a9a992b44ba4
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:b3118ca75b51fca1a993df7570c50e3c7c681c3c3d4e6da8aa4dd8b1cf982b9b

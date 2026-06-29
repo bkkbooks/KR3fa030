@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/129
+seq: 129
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 交食淩犯月食圖日食圖
+  hash: sha256:8f21ed513c2e98ef22cdafcb59fff99056166fb1ae6d9f1e372e66a756e49766
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:0d7c1b37ede796e079520c730635b85c80ed08d638408ccdcfd55a37777eceae

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1771
+seq: 1771
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 五墓亥卯未木墓在未寅午戌火墓在戌申子辰水墓在辰巳酉丑金墓在丑土墓在辰
+  hash: sha256:2ebddfb0c2441d25b8acec5d27248e954bfe42f349225dfcf0f9119d9d3c8cea
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:ebc083d1c46e3e3ebece058fd977ef9752f2b919d0754672673a9aa5d233c3ef

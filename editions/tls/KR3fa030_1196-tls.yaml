@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1196
+seq: 1196
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 皆不及犯彗孛客星見敗臼宋史天文志客星彗星犯之民饑流亡觀象玩占彗孛出敗臼天下有急兵年饑客星守犯敗臼天下兵起軍粮急石氏曰兵以飢起天文會通彗星如箒掃敗臼外夷宼中土星孛敗臼蒼白色者其下有死君有屠城客星犯敗臼外夷有兵謀一曰邉陲有暴兵起流星出入敗臼觀象玩占流星入敗臼天下有急發米粟事天文會通流星抵觸敗臼其國有奸使入境雲氣出入敗臼宋史天文志黑氣入主憂觀象玩點黑氣入敗臼天下人災
+  hash: sha256:afd8175da72f16febdf48572a2477da6afb61be1fc15ab9428972bdafa211478
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:6f8ecef88c1c438362139316d4d8957347511e53db1c4ea2ce33d15ed15930f9

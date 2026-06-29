@@ -1,0 +1,9 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/markers/218
+seq: 218
+markers:
+  front: []
+  body:
+  - {type: page-break, offset: 0, content: '', id: KR3fa030_tls_99a}
+  - {type: 'tls:seg-start', offset: 0, content: '', id: KR3fa030_tls_001-p99.s1.1, seg_type: comm, member_ids: [KR3fa030_tls_001-p99.s1.1, KR3fa030_tls_001-p99.s2.1, KR3fa030_tls_001-p99.s3.1, KR3fa030_tls_001-p99.s4.1, KR3fa030_tls_001-p99.s5.1, KR3fa030_tls_001-p99.s6.1, KR3fa030_tls_001-p99.s7.1, KR3fa030_tls_001-p99.s8.1, KR3fa030_tls_001-p99.s9.1]}
+  back: []
+hash: sha256:63b99e917508e725408af82170c2af2ea7c2a055a45c0a1104c7f983c171ed7b

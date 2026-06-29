@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/229
+seq: 229
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二星計二座十四星宋史長沙不附軫宿餘俱與步天歌同晉志以青邱在二十八宿之外與角宿庫樓等星義同
+  hash: sha256:f22f993548289f7904c7b04d81b07e8988552547f9c024385897e0742dad09cf
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:54ba58b897ba535b85a3ae89060e3c364a572bef4d7dcfbdc4e5d82262d821cb

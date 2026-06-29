@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1227
+seq: 1227
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 室宿占
+  hash: sha256:db59517ee380a677b5e8c119f885a15f1f23cc181c7c6b8b17945cfc03a5c85a
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:d7de1ba85622de8163da9769e467662098ee1f13f952520b17f6c703fb52877b

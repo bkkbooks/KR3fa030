@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/173
+seq: 173
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 志以狗國天雞天辨天籥建星皆屬天市垣餘在二十八宿之外與紫微垣太尊角室庫樓等星義同又按尾箕斗三宿界相比連天籥步位距三宿第一星箕為近若論全座遠近俱相差無多應從步天歌若農丈人近在斗下去箕遠乾象新書以之屬箕則非牛宿
+  hash: sha256:f3edf4a3cd81f9a58888d1f8e69571b93a16793ee4dfb92f869238b9a0053a45
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:3646d3cb9cb49900cf00dbecaebd59209ca759ceb984e855dc7c584fd87a0884

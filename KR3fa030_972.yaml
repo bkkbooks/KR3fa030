@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/972
+seq: 972
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 客星出天輻光芒相守外寇至流星出入天輻天文會通流星出天輻天子將出狩以其所之野命其國色黃車駕無虞餘色凶雲氣出入天輻天文會通黑雲氣入天輻法駕驚憂蒼白雲氣入之天子親戎服黃雲氣入之上下回環不奄天子安法駕備
+  hash: sha256:46e72fa2958b30b946d07af72acd0e7c0a358e10a1a12843a90c12adf957e8f1
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:752ab7b0a61db063f82fde59714a7b9f098272f6d616338618a835c6c7bf821d

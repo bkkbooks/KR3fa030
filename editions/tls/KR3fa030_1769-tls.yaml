@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1769
+seq: 1769
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 歲月日時刑子刑卯丑刑戌寅刑巳卯刑子辰刑辰巳刑申午刑午未刑丑申刑寅酉刑酉戍刑未亥刑亥凡上層刑下層者為刑下下層刑上層者為刑上刑下來者禍淺刑上來者靈深自刑煮兼刑上刑下其災尤深
+  hash: sha256:0b4a64614fda3303cfd814fc67eca57bef144097d2efc502f17a3178c40e5a25
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:b771e2025e0fdeab9ee8d6e3aebe651499755cb47c745c19ed58b150d910c15f

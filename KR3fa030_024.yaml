@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/24
+seq: 24
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 瑞星占卷五十二妖星占卷五十三客星占卷五十四流星占卷五十五風占卷五十六
+  hash: sha256:9c2ee83e787db9b311705d61cab89b879fdbdaecebfe3f99af25fab41c58e34a
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:7413b10c091de4995a05ff63377ca2f837e1e00e8a3c3d34610a734819ee23b7

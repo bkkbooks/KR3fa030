@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/159
+seq: 159
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 同宋史亦同其云普志以大角攝提屬太微垣折威頑在二十八宿之外與紫微垣太尊角宿內庫樓等星義同陽門見於隋志而晉志不載與天市垣市樓等星義同又按經星赤道度數右攝提在角亢之間左攝提折威陽門在亢氐之間軋象新書以右攝提屬角左攝提屬亢猶以經度言武密書以攝提折威陽門皆屬亢角則並不以經度言矣若以部步位遠近而論微特折威陽門距亢近而距角遠即右攝提距亢亦不為遠既總名為攝提何必分屬二宿當以步天歌為是氐宿
+  hash: sha256:8a43f83ddb0d7c3e9009f361ba5a173a2598472909d7a39650e15a7c735aec8e
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:9bc6b65b04655af2c91f9136598dcfacf3c805fa01295e168247813ae20b6957

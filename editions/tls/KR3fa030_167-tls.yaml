@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/167
+seq: 167
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 尾宿尾九星如鈎蒼龍尾下頭五點號龜星尾上天江四黃是尾東一箇名傳説東畔一魚子尾西一室是神宮所以列在後妃中宋史天文志云傳説魚一星天江四星龜五星步天歌與他書皆屬尾而晉志列天江於天市垣以傳説魚龜在二十八宿之外其説不同按步天歌神宮附尾宿為一座計尾宿經星凡五座二十一星令圖與步天歌同宋史神宮不附尾宿餘俱同其云晉志列天江於天市垣傳説魚在二十八宿之外與紫垣太尊角宿庫樓等星義同
+  hash: sha256:184532443fd44840b053b4234be0cc10ab5648d9d7c11cd8c22dfa0e08ed3bec
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:62b856652dc854733a05c5b1ca2f0bff749b15745ad9aabe6c533ecf28373174

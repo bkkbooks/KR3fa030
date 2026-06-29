@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1789
+seq: 1789
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 刑情第三刑情戊巳主之用本日支辰所刑按以戊巳主十二支故為戊子陽徵巳丑陰徵見前納音又按六情圖為卯原為陰賊今取所刑子刑卯故子為陰賊子原為食狼卯刑子故卯為貪狼餘倣此
+  hash: sha256:b2df0c8fec09a19fb4b273e00638c7c7411859fe3fab635a9fa7ab1d6a863250
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:c48555a4ac05038b03fa8cf8d4ea3b7a44e2d0a8520930c0af62df4a41ce18dc

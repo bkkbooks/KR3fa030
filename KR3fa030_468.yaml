@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/468
+seq: 468
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 日食在軫宋史天文志日食在軫憂在將相戒車駕之官觀象玩占貴臣亡一曰國有喪
+  hash: sha256:dac2759fcd19016c4c49e16a6e0c1681a1a8ac0b496b7709fdf7f51acc9e7718
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:7e6ca8d9a530dbcd2839b38c04ba678cb937756c095bc9c9fd1d697c2056605c

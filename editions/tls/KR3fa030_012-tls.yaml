@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/12
+seq: 12
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 天市垣占卷二十二角宿占卷二十三亢宿占卷二十四氐宿占卷二十五房宿占卷二十六
+  hash: sha256:b61da18d41564bdde35ac2161222685acc46d600e1ba2fc566ec591484d3c260
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:3a1ca0325ac8d319fd0ec19f3d669a52fe64ff56044ccd72c4b29e77d678cd52

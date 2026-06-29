@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1264
+seq: 1264
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 天文會通彗星干犯鉄鉞其國有兵變又曰兵潰將死星孛於鈇鉞其國有亂臣以竊主柄一曰亂臣賊子相牋之象客星犯鈇鉞其國有大臣以陰謀犯上不成流星出入鈇鉞天文會通流星干犯鈇鉞基國有急兵雲氣出入鈇鉞天文會通黑氣入鈇鉞其野有自立諸侯白雲氣出鈇鉞其國有強臣黃雲氣入鈇鉞天子以鈇鉞賜諸侯一曰上下之分嚴尊卑之禮得赤氣入之列國相侵伐青氣入之國饑
+  hash: sha256:f48f7bff1e53ffdb1b676c35f498da928052e18137dd1e6445b40ac9ef28a270
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:1cac818e870607bd172027ae8a37b42f98533c7532c342c829b42f1f7706cfd6

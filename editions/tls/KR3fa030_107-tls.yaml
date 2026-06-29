@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/107
+seq: 107
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 五星伏見土木火三星圖金水二星圖
+  hash: sha256:aba0ffacdabcbbde71530b94f270a93a075cc0be8cc71a51ec8e154c86673bea
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:259ca1c9d0e7699eeffbf2eb30a377ed038eb204a763567b6797e15dc275b031

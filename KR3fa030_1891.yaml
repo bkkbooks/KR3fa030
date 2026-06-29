@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1891
+seq: 1891
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 不至畫主雨言西鱟也若虹便雨還主晴
+  hash: sha256:7c81f446b1adfa6b5c622671c37fd1497288a366ddf17dfc0b0e4610beefeef6
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:e73dec3e5c1a8a552cf8ea7ad0f40c023c631adf3434e0a6bac84be7f371b6e6

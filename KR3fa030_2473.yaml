@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/2473
+seq: 2473
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星雜變占考
+  hash: sha256:5df781cb8e4d4ef2ae1d391eaec129457dbc291da63b35274ab2f64244b5f4e2
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:1e104867d384b0f509dd7228232c727117b41663630cb528a9a9d59128bedbf5

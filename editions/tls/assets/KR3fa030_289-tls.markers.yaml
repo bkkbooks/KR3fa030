@@ -1,0 +1,9 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/markers/289
+seq: 289
+markers:
+  front: []
+  body:
+  - {type: page-break, offset: 0, content: '', id: KR3fa030_tls_134a}
+  - {type: 'tls:seg-start', offset: 0, content: '', id: KR3fa030_tls_001-p134.s1.1, seg_type: comm, member_ids: [KR3fa030_tls_001-p134.s1.1, KR3fa030_tls_001-p134.s2.1, KR3fa030_tls_001-p134.s3.1, KR3fa030_tls_001-p134.s4.1, KR3fa030_tls_001-p134.s5.1, KR3fa030_tls_001-p134.s6.1, KR3fa030_tls_001-p134.s7.1, KR3fa030_tls_001-p134.s8.1, KR3fa030_tls_001-p134.s9.1, KR3fa030_tls_001-p134.s10.1, KR3fa030_tls_001-p134.s12.1, KR3fa030_tls_001-p134.s13.1, KR3fa030_tls_001-p134.s14.1, KR3fa030_tls_001-p134.s15.1, KR3fa030_tls_001-p134.s16.1, KR3fa030_tls_001-p134.s17.1, KR3fa030_tls_001-p134.s18.1, KR3fa030_tls_001-p134.s19.1, KR3fa030_tls_001-p134.s20.1, KR3fa030_tls_001-p134.s21.1, KR3fa030_tls_001-p135.s1.1, KR3fa030_tls_001-p135.s2.1, KR3fa030_tls_001-p135.s3.1, KR3fa030_tls_001-p135.s4.1, KR3fa030_tls_001-p135.s5.1, KR3fa030_tls_001-p135.s6.1, KR3fa030_tls_001-p135.s7.1, KR3fa030_tls_001-p135.s8.1, KR3fa030_tls_001-p135.s9.1, KR3fa030_tls_001-p135.s10.1, KR3fa030_tls_001-p135.s12.1, KR3fa030_tls_001-p135.s13.1, KR3fa030_tls_001-p135.s14.1, KR3fa030_tls_001-p135.s15.1, KR3fa030_tls_001-p135.s16.1, KR3fa030_tls_001-p135.s17.1, KR3fa030_tls_001-p135.s18.1, KR3fa030_tls_001-p135.s19.1, KR3fa030_tls_001-p135.s20.1, KR3fa030_tls_001-p135.s21.1]}
+  back: []
+hash: sha256:452f0f89c32a941c0c0bc22ead76ad7807ebcb0feb5a2dd43256af82b620384c

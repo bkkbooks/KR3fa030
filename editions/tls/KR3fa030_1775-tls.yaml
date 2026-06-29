@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1775
+seq: 1775
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 支衝子衝午午衝子丑衝未未衝丑寅衝申申衝寅卯衝本本衝犯辰衝戌戌衝辰巳衝亥亥衝巳
+  hash: sha256:29ccfe98141f074b1c88ef708f396e6888bbef175b3ea237e400ae1a95a03706
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:effd0afba458e3071179e4ab566bb800c48036d553501ba32363ca64d1da1651

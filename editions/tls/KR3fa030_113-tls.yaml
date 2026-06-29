@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/113
+seq: 113
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 下至次輪旁與地參直則見為留留而益下則退退行順日則夕不見復與日同度為合退伏退伏之後星在日西則晨見東方退行退行漸上至次輪旁則又留留而復順順行近日則晨不見與日同度又為合伏矣
+  hash: sha256:b05800fe0e4af2434b9b9de17c1a6e4e37a9858637bc4339dcee18b7a86aa74e
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:40f00cf09d562b6a1f678309fe54477fe68e79859c205206ba80a8a1bc17665a

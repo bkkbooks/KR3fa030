@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/338
+seq: 338
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 象占總論
+  hash: sha256:bc5e9187a9d5a808fcc919e8f2e7765037c41d7f3958351f52ac0e065a925733
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:a2e635ced2571bd6371b81b079adb73d7578503303a90ff0a316bfb4f75e650c

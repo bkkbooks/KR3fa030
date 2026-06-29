@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/2147
+seq: 2147
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 光宗泰昌元年八月十三日以後淮安每夜月五彩光華半月不止熹宗天啟二年五月辛酉巳時兗州見明當午有星隨月西轉愍帝崇禎四年十月丙午月畫見十三年四月月入井暈七月日晦無光
+  hash: sha256:ee9b5faeff81ce9deb5773d2742f2dc135bcd858b76e69df36892760f3f00865
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:1bb0c60d250518b432d0acab0448ec5d613f5212db65f10d1549c0ba1d077b38

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/6
+seq: 6
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 象占総論卷七天占卷八地占卷九日占卷十日食占卷十一
+  hash: sha256:2971dbfe97016cf7c6cca9bd2ca2ba1f270f685ffcfe1ab0c1ff7759a918c265
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:1640c36b42927a282508b27121f1db9e514e0032a2f8b9648216509dd4581d1a

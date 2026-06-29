@@ -1,0 +1,8 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/markers/2857
+seq: 2857
+markers:
+  front: []
+  body:
+  - {type: page-break, offset: 0, content: '', id: KR3fa030_tls_1367a}
+  back: []
+hash: sha256:5929f8f9b0e220ad97751fcd6a4edbbb4bca715b1020349e7ffd0e530a54e0f9

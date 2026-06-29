@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/141
+seq: 141
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 兩極則漸狹蓋天圖寫渾於平赤道而外其度益廣故赤道以外之星座其疏密之狀與仰觀不合令三恆二十八宿穀自為圖惟紫微恆近繞北極仍以蓋天法為凖太微天市二垣及二十八宿則皆依渾天法按距赤道之遠近推其度之廣狹各依經緯圖之庶與天象符合至歌後所採諸書有可引據者分見後垣宿占下茲不載紫微垣
+  hash: sha256:6889f308f14b6804763e258a590daed8c76de9f54391f2f53786906b394bb8b9
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:c64198342b549f82ce23df7cbefcf2dba06c5ca1763e9c0659186a3f95b1a028

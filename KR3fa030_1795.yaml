@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1795
+seq: 1795
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 三辰八角按三辰者謂申子辰巳本丑亥卯未寅午戌為三合之辰也八角即八卦辱殺反吉抵誕忿争等名無甚義理玩占戟此今何存之其風占附於末
+  hash: sha256:86a3b540f5cdc232e8dcda267535abc5e6ea786e803602ebd7bede70b51e4d5e
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:7f533ba93c3eba69d3829099ed4573d0dd65860325b9b8ef447012a4395fea59

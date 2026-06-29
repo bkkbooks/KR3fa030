@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1981
+seq: 1981
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 地占考
+  hash: sha256:9ee2b581ec6346d1c114fd8d71cf5cb08a67abd82c60936be6504ee9eb9b075b
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:bf1d6bb9e6b697e4eaca36c0e9e595d4caefafa6277b8695587d89b2efd978c8

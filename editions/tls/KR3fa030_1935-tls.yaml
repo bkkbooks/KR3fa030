@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1935
+seq: 1935
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 霧占蒙霾占附露占霜占氷占
+  hash: sha256:73154dad50de5e7467bf22d1fee7e94db4954da3296a6dc22d5e9f0fdb796414
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:3660dee91e06cc0644871583d9940514b83cebe9311b052c9ecc4586c246aa0f

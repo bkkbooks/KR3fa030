@@ -1,0 +1,47 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/markers/1686
+seq: 1686
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa030_tls_001-p806.s1}
+  - {type: line-break, offset: 0, content: '', id: KX_1_dup753, _xml_error: duplicate-id, _xml_original_id: KX_1}
+  - {type: 'tls:seg', offset: 20, content: '', id: KR3fa030_tls_001-p806.s2}
+  - {type: line-break, offset: 20, content: '', id: KX_2_dup783, _xml_error: duplicate-id, _xml_original_id: KX_2}
+  - {type: 'tls:seg', offset: 22, content: '', id: KR3fa030_tls_001-p806.s3}
+  - {type: line-break, offset: 22, content: '', id: KX_3_dup725, _xml_error: duplicate-id, _xml_original_id: KX_3}
+  - {type: 'tls:seg', offset: 32, content: '', id: KR3fa030_tls_001-p806.s4}
+  - {type: line-break, offset: 32, content: '', id: KX_4_dup716, _xml_error: duplicate-id, _xml_original_id: KX_4}
+  - {type: 'tls:seg', offset: 34, content: '', id: KR3fa030_tls_001-p806.s5}
+  - {type: line-break, offset: 34, content: '', id: KX_5_dup708, _xml_error: duplicate-id, _xml_original_id: KX_5}
+  - {type: 'tls:seg', offset: 52, content: '', id: KR3fa030_tls_001-p806.s6}
+  - {type: line-break, offset: 52, content: '', id: KX_6_dup707, _xml_error: duplicate-id, _xml_original_id: KX_6}
+  - {type: 'tls:seg', offset: 65, content: '', id: KR3fa030_tls_001-p806.s7}
+  - {type: line-break, offset: 65, content: '', id: KX_7_dup699, _xml_error: duplicate-id, _xml_original_id: KX_7}
+  - {type: 'tls:seg', offset: 87, content: '', id: KR3fa030_tls_001-p806.s8}
+  - {type: line-break, offset: 87, content: '', id: KX_8_dup691, _xml_error: duplicate-id, _xml_original_id: KX_8}
+  - {type: 'tls:seg', offset: 109, content: '', id: KR3fa030_tls_001-p806.s9}
+  - {type: line-break, offset: 109, content: '', id: KX_9_dup690, _xml_error: duplicate-id, _xml_original_id: KX_9}
+  - {type: 'tls:seg', offset: 131, content: '', id: KR3fa030_tls_001-p806.s10}
+  - {type: line-break, offset: 131, content: '', id: KX_10_dup683, _xml_error: duplicate-id, _xml_original_id: KX_10}
+  - {type: 'tls:seg', offset: 139, content: '', id: KR3fa030_tls_001-p806.s12}
+  - {type: line-break, offset: 139, content: '', id: KX_12_dup703, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg', offset: 141, content: '', id: KR3fa030_tls_001-p806.s13}
+  - {type: line-break, offset: 141, content: '', id: KX_13_dup698, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg', offset: 164, content: '', id: KR3fa030_tls_001-p806.s14}
+  - {type: line-break, offset: 164, content: '', id: KX_14_dup693, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: 'tls:seg', offset: 187, content: '', id: KR3fa030_tls_001-p806.s15}
+  - {type: line-break, offset: 187, content: '', id: KX_15_dup692, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 210, content: '', id: KR3fa030_tls_001-p806.s16}
+  - {type: line-break, offset: 210, content: '', id: KX_16_dup686, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: 'tls:seg', offset: 233, content: '', id: KR3fa030_tls_001-p806.s17}
+  - {type: line-break, offset: 233, content: '', id: KX_17_dup683, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  - {type: 'tls:seg', offset: 253, content: '', id: KR3fa030_tls_001-p806.s18}
+  - {type: line-break, offset: 253, content: '', id: KX_18_dup675, _xml_error: duplicate-id, _xml_original_id: KX_18}
+  - {type: 'tls:seg', offset: 255, content: '', id: KR3fa030_tls_001-p806.s19}
+  - {type: line-break, offset: 255, content: '', id: KX_19_dup667, _xml_error: duplicate-id, _xml_original_id: KX_19}
+  - {type: 'tls:seg', offset: 266, content: '', id: KR3fa030_tls_001-p806.s20}
+  - {type: line-break, offset: 266, content: '', id: KX_20_dup660, _xml_error: duplicate-id, _xml_original_id: KX_20}
+  - {type: 'tls:seg', offset: 279, content: '', id: KR3fa030_tls_001-p806.s21}
+  - {type: line-break, offset: 279, content: '', id: KX_21_dup651, _xml_error: duplicate-id, _xml_original_id: KX_21}
+  back: []
+hash: sha256:3e4db54abbdf1bd1672485c0412f75961a392850292b90e44ab7a98eb74c68bd

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/2132
+seq: 2132
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 愍帝崇禎二年五月乙酉朔日有食之四年十月辛丑朔七年三月丁亥朔十年正月辛丑朔十四年十月癸夘朔十六年二月乙亥朔日食
+  hash: sha256:51ed6ee7b5d571b73730e9ffc9b827b3921e12fd1b97ee84e9ca7426c2970c77
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:924cdd17960f84acbed2a0875cf6b8dd62fdd5cdbb595b1f443f1c94056df4b1

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/69
+seq: 69
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 天文全圖
+  hash: sha256:f717dd5371b4f829b0e3cae077c1a2b279b43d280db1104a236ec05d1f1595b6
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:834c6d0528a852d35d56d3cffcc97669c9631ad29f57c7ddea8566b99bbc02f8

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/2715
+seq: 2715
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 寧宗慶元二年六月壬申台州暴風雨駕海潮壞屋田六年夏常風當夏而寒嘉定二年七月壬辰台州大風雨駕海潮壞屋殺人三年八月癸酉大風連日大木皆拔折木奏堕果實上露禱至於丙子乃息後御史朝陵於紹興府歸奏風壞陵殿宮墻六十餘昕折陵木三千餘株六年十二月餘姚縣風潮壞海堤亘八鄉七年正月庚辰江州燈夕黑雲暴風暮作郡治游人相踐死於門者二十餘人十一月二日甲寅大風十六年秋大風拔木害稼十七年秋福州颶風大作壞田損稼冬鄂州暴風壞戰艦二百餘壽昌軍壞戰艦六十餘江州興國軍亦如之
+  hash: sha256:9ce79dde613e38dbb8b4ef38759545dcd2a3c714d15357b2f6d3cb4ab0d5de6b
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:6ce592ef223c1b02a63bafd46594ddad3edffac68712719ac5f41d8fcc05ba10

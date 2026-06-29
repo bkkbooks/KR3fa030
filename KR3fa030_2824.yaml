@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/2824
+seq: 2824
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 而寒四年正月壬辰雪與雹俱開祐二年正月己酉雨雹而雷嘉定元年閏四月壬申雨雹害稼二年三月乙未雨雹六年夏浙江郡國雨雹害稼十五年九月癸丑大震雨雹十六年秋又雹
+  hash: sha256:bd025e3c283c89f98b2d89ad775bc94b907951e17186725cbaa8506e10e66e48
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:47f2a083203b62e6363824dce0960747aa72cddda50b56cee7dd95e152528e70

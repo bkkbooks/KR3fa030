@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/30
+seq: 30
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 日食占考卷六十五月占考卷六十六月食占考卷六十七五星占考卷六十八恆星占考上卷六十九
+  hash: sha256:d55954aeffe343264b6a79acb627dcf5a18ab2725835f2078e6370ab60d3bafe
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:8ca020c58fdeee67236a170d52ba782c75cad1367252f423aefbda606f95d47b

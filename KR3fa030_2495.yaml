@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/2495
+seq: 2495
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 老人星又見孝宗弘治二年二月壬寅老人星見三年二月己酉八月丙午四年二月壬子八月癸丑五年二月甲寅八月戊午七年八月乙丑八年二月庚午九年二月乙亥八月辛巳十年二月壬午八月壬午十一年二月乙酉八月己丑十二年八月壬辰十三年二月丙午八月丁酉十四年二月壬寅八月丁丑十五年二月辛酉八月癸丑十六年二月乙夘八月丁巳十七年二月戊午八月戊辰十八年二月壬戍八月甲子老人星並見神宗萬厯三十六年二月己未南京老人星見丁位八月丙子南京老人星丙位
+  hash: sha256:d7b9e918f123cbb7f085b9eee1a5fdc872b84701bca258adac708992c48df1ba
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:d51d3d3996597741b805f3860b97569352c1f1a804d23658a86b8e7688d42591

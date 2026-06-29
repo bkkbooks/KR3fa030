@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/183
+seq: 183
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 司命司祿入虛座宿司危司非入女宿敗臼半入危宿乾象新書以司命司祿屬女則非而以司危司非屬女敗臼屬危亦尚有固但危非命祿四星步位皆距虛甚近屬虛為是敗臼雖距危近然步天歌史志皆屬虛宿應仍之危宿
+  hash: sha256:ddae918819183bb51ec07e8eec6b33d5341b89c014dce85f194c3ac0e34f1e9c
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:22a301d4e5834f92f03740b754ab719ba9ac636ecd2b39a71124604ce7a38118

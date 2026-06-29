@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/181
+seq: 181
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 虛宿虛上下各一如連珠命祿危非虛上呈虛危這下哭泣星哭泣雙雙下壘城天壘團圓十三星敗臼四星城下橫臼西三力奪離瑜明宋史天文志云步天歌司命司祿司危司非哭泣天壘城離瑜敗臼已上諸星俱屬虛實宿司命司祿司危司非離瑜敗臼晉志不載隋志有之乾象新書以司命司祿司危司非屬須女泣星敗臼屬危武密書與步天歌同合按步天歌虛宿經星凡十二座積三十四星今圖與步天歌同宋史亦同其云司命司祿司危司非離瑜敗臼晉志不載隋志有之與天市垣市樓等星義同又按赤道經度
+  hash: sha256:7338e5849acd6a99286b2acba32a4386e1f4fef74d4a0ed5510626194dccd3e5
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:d5015b6acdf9665994d77b5d4a7547d90e5285d349c0c70f6a8b8cd7e1b0316f

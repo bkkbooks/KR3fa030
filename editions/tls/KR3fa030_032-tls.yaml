@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/32
+seq: 32
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 恒星占考下卷七十星雜變占考卷七十一瑞星占考卷七十二妖星占考卷七十三客星占考卷七十四
+  hash: sha256:4f625bb6e4614968e085c2ab59f0430a4336b6d7ca934ae4c6201809d75d8caf
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:41f6c63266e4495066854772a58f5ba4d421fdbfb87315f2903457b77b15ca34

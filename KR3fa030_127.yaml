@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/127
+seq: 127
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 按月行有逢疾故上弦距朔下弦距望或六日有竒或八日有竒不必定於七日半而望之距朔或十四日有竒或十六日有竒亦不定於十五日而兩弦距日九十度望距日一百八十度則一也考成另詳本法
+  hash: sha256:b09fc450035c8a3a554bfbf0990819fe80832b209246ab5a67110a1a9a6301bc
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:9de5abaa056bd5dbba063e725fef74b849ebd8f52f7ab2ba7db881fa4dddb24b

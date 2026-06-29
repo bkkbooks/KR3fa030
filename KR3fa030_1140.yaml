@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1140
+seq: 1140
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 軍鼓用天文會通天桴四星明潤則天下偃武按天桴四星其最南一星亦在黃道北十九度弱月五星皆不及犯彗孛客星見天桴宋史天文志客星犯之主刻漏失時天文會通彗掃天桴不有叛軍必有亡國星孛天桴中其野有暴死主將客星犯天桴軍鼓棄流星出入天桴天文會通流星犯天桴其野有盜亦曰有急兵雲氣出入天桴天文會通黃雲氣如蓋覆天桴將士有軍功餘色皆凶
+  hash: sha256:82c02b3e4955015ebc022b17892bee9abd2df4ebe2542d7abab07b2c2d7c5516
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:e78bd14ff2d7a3af655439c4e76b0a6801b706160243bc2f5cf479bf2776de54

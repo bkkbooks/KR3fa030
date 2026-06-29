@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/153
+seq: 153
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 志屬太微垣與紫微垣太尊星義同又按經星赤道度數女牀在尾箕之間貫索在氐房心之間七公在氐房心尾之間乾象新書女牀屬箕貫索屬房七公屬氐武密以七公屬房又屬尾貫索屬房又屬心女牀屬於尾箕蓋以經度相近之故若論緯度步位女牀七公貫索三星在上中隔天市垣下方為氐房心尾箕諸宿是三星去宿甚遠而距天市垣則甚近當以步天歌為是角宿
+  hash: sha256:3b22ed9d18337bcc5ba49f30cccfb736558bdcdffd77a63680bbc3881d3f6a6a
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:d463ea7e20309072487aaad94c27e16224af835be1e38c506eaf277fdaee1189

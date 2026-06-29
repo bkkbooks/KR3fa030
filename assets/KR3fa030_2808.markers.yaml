@@ -1,0 +1,47 @@
+canonical_identifier: bkk:krp/KR3fa030/bkk/v1/markers/2808
+seq: 2808
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa030_tls_001-p1343.s1}
+  - {type: line-break, offset: 0, content: '', id: KX_1_dup1264, _xml_error: duplicate-id, _xml_original_id: KX_1}
+  - {type: 'tls:seg', offset: 22, content: '', id: KR3fa030_tls_001-p1343.s2}
+  - {type: line-break, offset: 22, content: '', id: KX_2_dup1319, _xml_error: duplicate-id, _xml_original_id: KX_2}
+  - {type: 'tls:seg', offset: 44, content: '', id: KR3fa030_tls_001-p1343.s3}
+  - {type: line-break, offset: 44, content: '', id: KX_3_dup1238, _xml_error: duplicate-id, _xml_original_id: KX_3}
+  - {type: 'tls:seg', offset: 65, content: '', id: KR3fa030_tls_001-p1343.s4}
+  - {type: line-break, offset: 65, content: '', id: KX_4_dup1226, _xml_error: duplicate-id, _xml_original_id: KX_4}
+  - {type: 'tls:seg', offset: 89, content: '', id: KR3fa030_tls_001-p1343.s5}
+  - {type: line-break, offset: 89, content: '', id: KX_5_dup1215, _xml_error: duplicate-id, _xml_original_id: KX_5}
+  - {type: 'tls:seg', offset: 112, content: '', id: KR3fa030_tls_001-p1343.s6}
+  - {type: line-break, offset: 112, content: '', id: KX_6_dup1211, _xml_error: duplicate-id, _xml_original_id: KX_6}
+  - {type: 'tls:seg', offset: 135, content: '', id: KR3fa030_tls_001-p1343.s7}
+  - {type: line-break, offset: 135, content: '', id: KX_7_dup1197, _xml_error: duplicate-id, _xml_original_id: KX_7}
+  - {type: 'tls:seg', offset: 158, content: '', id: KR3fa030_tls_001-p1343.s8}
+  - {type: line-break, offset: 158, content: '', id: KX_8_dup1185, _xml_error: duplicate-id, _xml_original_id: KX_8}
+  - {type: 'tls:seg', offset: 182, content: '', id: KR3fa030_tls_001-p1343.s9}
+  - {type: line-break, offset: 182, content: '', id: KX_9_dup1182, _xml_error: duplicate-id, _xml_original_id: KX_9}
+  - {type: 'tls:seg', offset: 185, content: '', id: KR3fa030_tls_001-p1343.s10}
+  - {type: line-break, offset: 185, content: '', id: KX_10_dup1174, _xml_error: duplicate-id, _xml_original_id: KX_10}
+  - {type: 'tls:seg', offset: 210, content: '', id: KR3fa030_tls_001-p1343.s12}
+  - {type: line-break, offset: 210, content: '', id: KX_12_dup1190, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg', offset: 232, content: '', id: KR3fa030_tls_001-p1343.s13}
+  - {type: line-break, offset: 232, content: '', id: KX_13_dup1183, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg', offset: 255, content: '', id: KR3fa030_tls_001-p1343.s14}
+  - {type: line-break, offset: 255, content: '', id: KX_14_dup1184, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: 'tls:seg', offset: 277, content: '', id: KR3fa030_tls_001-p1343.s15}
+  - {type: line-break, offset: 277, content: '', id: KX_15_dup1181, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 300, content: '', id: KR3fa030_tls_001-p1343.s16}
+  - {type: line-break, offset: 300, content: '', id: KX_16_dup1173, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: 'tls:seg', offset: 323, content: '', id: KR3fa030_tls_001-p1343.s17}
+  - {type: line-break, offset: 323, content: '', id: KX_17_dup1166, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  - {type: 'tls:seg', offset: 345, content: '', id: KR3fa030_tls_001-p1343.s18}
+  - {type: line-break, offset: 345, content: '', id: KX_18_dup1157, _xml_error: duplicate-id, _xml_original_id: KX_18}
+  - {type: 'tls:seg', offset: 368, content: '', id: KR3fa030_tls_001-p1343.s19}
+  - {type: line-break, offset: 368, content: '', id: KX_19_dup1145, _xml_error: duplicate-id, _xml_original_id: KX_19}
+  - {type: 'tls:seg', offset: 390, content: '', id: KR3fa030_tls_001-p1343.s20}
+  - {type: line-break, offset: 390, content: '', id: KX_20_dup1135, _xml_error: duplicate-id, _xml_original_id: KX_20}
+  - {type: 'tls:seg', offset: 413, content: '', id: KR3fa030_tls_001-p1343.s21}
+  - {type: line-break, offset: 413, content: '', id: KX_21_dup1126, _xml_error: duplicate-id, _xml_original_id: KX_21}
+  back: []
+hash: sha256:bd60b49d6d9eaceebf8569b87a8a2695077b3c95f464ae7866df0b390fa2717f

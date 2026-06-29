@@ -1,0 +1,9 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/markers/1266
+seq: 1266
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa030_tls_001-p605.s2}
+  - {type: line-break, offset: 0, content: '', id: KX_2_dup583, _xml_error: duplicate-id, _xml_original_id: KX_2}
+  back: []
+hash: sha256:e0039132468cc092aa6cc9018e9df630ce46d1ec25bd95121bfce22800492500

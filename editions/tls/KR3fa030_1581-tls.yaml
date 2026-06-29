@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1581
+seq: 1581
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 彗孛客星見酒旗宋史天文志客彗犯主以酒過為相所害觀象玩占客星守酒旗天子飲食失度荊州占衣天下大酺以酒食害財天文會通彗掃酒旗主酒食之官有陰謀星孛酒旗有飲食之憂客彗孛干犯出之及赤氣入之宜節宴飲防察近人流星出入酒旗天文會通流星入酒星則主有進飲食若流星色白而隱隱有聲則憂飲食之毒流星犯入酒星人民因酒為亂又曰天子以酒食財物晹宗室雲氣出入酒旗宋史天文志赤雲氣入君主以酒失天文會通黑雲氣入酒星侵軒轅則有進毒以酒者黃氣繞酒星主有進美酒蒼白氣入之主兵起
+  hash: sha256:741b9f05baa6041b0e02b2a636922f30fbafd1ba1e99f5c9e06c3973425c4af3
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:eeabf9c92beb0742a483d5e506a28bb9a43899c1f750558a181caff32eb1a12a

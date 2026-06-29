@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1785
+seq: 1785
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 本情第一本情甲乙主之用本日支辰按以甲乙主十二支故為甲子陽商乙丑陰商見前納音又按六情圖內子為貪狼丑為公正今用本日支辰故子仍為貪狼丑仍為公正餘倣此
+  hash: sha256:4ccb473ee432f583f2b2b08a2693ce6f343fe9de478a6425f55e73c54ff17014
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:5563d130286dc3e2bf8091e75be3fe99f997dd89cf1538796007052adba7033c

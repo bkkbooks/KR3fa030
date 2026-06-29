@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/453
+seq: 453
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 壬戍日觀象玩占壬戍日蝕小人用事癸亥日觀象玩占癸亥日蝕大雨水
+  hash: sha256:29df1f11caecb943696aa4f63a257c0c0a1c31e65d5bd62482340b1680826187
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:d22b4c71011b6a79d4b870c6f9f0ea5e0f80cffe7468e8a296794989af9dc2dd

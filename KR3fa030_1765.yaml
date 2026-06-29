@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1765
+seq: 1765
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 歲月日時殺寅午戌殺在丑巳酉丑殺在辰申子辰殺在未亥卯未殺在戌
+  hash: sha256:072a7ba99f224a98fd40032c780796e982b1fea35c1e4be9259337f865a4fc55
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:276b7d4ce3ba205fb28f43f2d5f63312d6c4cd3a7ae4dfac0027b86c5ea5565e

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1893
+seq: 1893
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 雷電占雨占雹占附
+  hash: sha256:d7eb85034d571985ff63df649c6a2b7252c0a338225dd89e795c18f9d9c77791
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:0161224d0082d6ca099438716edb432211e69f2d0be14a077666e9bc6a4bdb3a

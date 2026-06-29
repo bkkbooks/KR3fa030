@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/169
+seq: 169
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 箕宿箕四星形狀似簸箕箕下三星名木杵箕前一黑是糠皮宋史天文志晉志糠一星杵三星在二十八宿之外乾象新書與步天歌皆屬箕宿按步天歌箕宿經星凡三座積八星今圖與步天歌同宋史亦同其云晉志糠一星杵三星在二十八宿之外與角宿庫樓等星義同
+  hash: sha256:f753e0327fda5838faf7081b703eab98a558a8da6eaaa203352342b48d393797
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:44c772a1f10287533817e2da17fb36babe030aa5a54b84b45da92ec3d3f033e6

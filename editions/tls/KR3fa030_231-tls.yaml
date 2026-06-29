@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/231
+seq: 231
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 經星去極入宿度
+  hash: sha256:1c3eee665bc6a5d791360c098d16bc0614c3582d37203319aecb69a868b8009b
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:c196026e2fbbcb37031e1a3757b8e998a50b8bd44375c833352548cf42621199

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1225
+seq: 1225
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 天文會通天鈎九星主掌與服之官百工之職也按鈎九星其最南一星亦在黃道北六十一度半弱月五星皆不及犯彗孛客星見鈎星天文會通彗星犯鈎星地震星孛鈎星年榖不登衣服之僣客星犯鈎星色赤黃其國有衣服之僣又鈎衣服僣上則客星犯鈎星流星出入鈎星天文會通流星出犯鈎星異國有進御衣者又曰流星干犯鈎星衣服不正雲氣出入鈎星天文會通黃雲氣犯鈎星郵傳無虞黑氣入之兵起車駕滿道路青白赤氣犯之俱主兵起
+  hash: sha256:976771626d2375bb390fd278469a4f526998e50e1a8bca81bc1e4e2d9ffe4845
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:8abe8d00ef8fb1e47357d5000476b12d3bb479577daa75067a3dbe2c375fbf6e

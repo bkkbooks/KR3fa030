@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1777
+seq: 1777
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 五音納音宮數一為君為身徵數三為令為宗廟先人為鬼怪羽數五為物為境界為妻為財商數七為臣為子為僕角數九為事為病為死為丧甲丙戊庚壬為五陽壬子午寅申辰戌為六陽支故其五音属陽乙丁巳辛癸為五陰壬卫未卯酉巳亥為六陰支故其五音属陰
+  hash: sha256:2a14e4941934844c33f67427186f9de8a85489d1c0860bb73f237fa8a190be40
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:bdb858c8d00694f6bd5ff14108997b1f40c0d387f74134447be0e1cceda0311f

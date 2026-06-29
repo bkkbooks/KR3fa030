@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/193
+seq: 193
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二星在壁下壁下即雷電之東旁也宋史壁宿內無土公二星或以二座為一座也又按步天歌室宿內有鐵鉞三星而壁宿內有鐵鑽五星即在室宿內羽林之旁實係二座非重出也令圖並厯來星圖土功吏土功鐵鉞鑽各為一座分屬室壁相沿久矣霹靂雲雨晉志無隋志有與天市垣市樓等星義同天厩晉志屬天市垣與紫微垣太尊等星義同武密以雲雨屬室與斗宿內天䈁義同奎宿
+  hash: sha256:0a662b8e123422947e31192ee66e2747ee834f8d66a35e4677a6daaf3bde5b32
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:416b96090ef82d86b2ccd322291579ec08b2887837253ace849e2017274e7947

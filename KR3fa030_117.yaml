@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/117
+seq: 117
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 火星視行圖火星南緯六度四十七分北緯四度一十一分歲輪一周輪心平行四百餘度金星視行圖金星南緯九度弱北緯八度半強歲輪一周輪心平行五百七十餘度
+  hash: sha256:0e8da743d948548cc215491b5edb6b62ee579d55749f38e4c2343df5bc25ada0
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:581699bef1b39ada5af10a887d420a5c1fb5e675ff48260c937e0c35b547a4fd

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/1024
+seq: 1024
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 受誅士卒多死者流星出入積卒觀象玩占流星入積卒兵起將死雲氣出入積卒宋史天文志雲氣犯積卒青赤為大臣持臣欲論兵事天文會通黃雲氣入積卒禁兵強盛餘色俱凶
+  hash: sha256:6083a05b91c13036d08953f665df34234ae600bfc3f4e11a40b06f94725e1cd6
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:afa1cdaf6ff76deff2d29100d6945488afaf99dfe879e71c9059b9c84c96ff34

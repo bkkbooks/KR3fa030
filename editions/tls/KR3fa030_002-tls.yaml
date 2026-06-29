@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa030/tls/v1/juan/2
+seq: 2
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 卷一天體黃赤道經緯度天文全圖天漢全圖卷二日月行道五星伏見
+  hash: sha256:176eef185ffd887aaa520a4e3622ebf0acc071a4235ca4037413151e26a2caa8
+metadata:
+  title: 欽定天文正義
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa030.xml
+hash: sha256:1842cc78d60adcee231f67e1c799cb3cec18a27dd5dc12b1d61f6fe6b3dd64c2
