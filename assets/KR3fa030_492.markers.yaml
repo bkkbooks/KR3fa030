@@ -15,7 +15,6 @@ markers:
   - {type: line-break, offset: 91, content: '', id: KX_5_dup182, _xml_error: duplicate-id, _xml_original_id: KX_5}
   - {type: 'tls:seg', offset: 114, content: '', id: KR3fa030_tls_001-p230.s6}
   - {type: line-break, offset: 114, content: '', id: KX_6_dup181, _xml_error: duplicate-id, _xml_original_id: KX_6}
-  - {type: substitution, offset: 130, original: 争, replacement: 爭, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3177}}
   - {type: 'tls:seg', offset: 136, content: '', id: KR3fa030_tls_001-p230.s7}
   - {type: line-break, offset: 136, content: '', id: KX_7_dup175, _xml_error: duplicate-id, _xml_original_id: KX_7}
   - {type: 'tls:seg', offset: 159, content: '', id: KR3fa030_tls_001-p230.s8}
@@ -24,7 +23,6 @@ markers:
   - {type: line-break, offset: 182, content: '', id: KX_9_dup169, _xml_error: duplicate-id, _xml_original_id: KX_9}
   - {type: 'tls:seg', offset: 204, content: '', id: KR3fa030_tls_001-p230.s10}
   - {type: line-break, offset: 204, content: '', id: KX_10_dup162, _xml_error: duplicate-id, _xml_original_id: KX_10}
-  - {type: substitution, offset: 213, original: 丧, replacement: 喪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0478}}
   - {type: 'tls:seg', offset: 227, content: '', id: KR3fa030_tls_001-p230.s12}
   - {type: line-break, offset: 227, content: '', id: KX_12_dup185, _xml_error: duplicate-id, _xml_original_id: KX_12}
   - {type: 'tls:seg', offset: 250, content: '', id: KR3fa030_tls_001-p230.s13}
@@ -33,10 +31,8 @@ markers:
   - {type: line-break, offset: 273, content: '', id: KX_14_dup180, _xml_error: duplicate-id, _xml_original_id: KX_14}
   - {type: 'tls:seg', offset: 296, content: '', id: KR3fa030_tls_001-p230.s15}
   - {type: line-break, offset: 296, content: '', id: KX_15_dup181, _xml_error: duplicate-id, _xml_original_id: KX_15}
-  - {type: substitution, offset: 307, original: 蜺, replacement: 霓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-2495}}
   - {type: 'tls:seg', offset: 319, content: '', id: KR3fa030_tls_001-p230.s16}
   - {type: line-break, offset: 319, content: '', id: KX_16_dup178, _xml_error: duplicate-id, _xml_original_id: KX_16}
-  - {type: substitution, offset: 321, original: 蜺, replacement: 霓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-2495}}
   - {type: 'tls:seg', offset: 342, content: '', id: KR3fa030_tls_001-p230.s17}
   - {type: line-break, offset: 342, content: '', id: KX_17_dup176, _xml_error: duplicate-id, _xml_original_id: KX_17}
   - {type: 'tls:seg', offset: 365, content: '', id: KR3fa030_tls_001-p230.s18}
@@ -47,7 +43,5 @@ markers:
   - {type: line-break, offset: 411, content: '', id: KX_20_dup163, _xml_error: duplicate-id, _xml_original_id: KX_20}
   - {type: 'tls:seg', offset: 434, content: '', id: KR3fa030_tls_001-p230.s21}
   - {type: line-break, offset: 434, content: '', id: KX_21_dup155, _xml_error: duplicate-id, _xml_original_id: KX_21}
-  - {type: substitution, offset: 440, original: 丧, replacement: 喪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0478}}
-  - {type: substitution, offset: 455, original: 丧, replacement: 喪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0478}}
   back: []
-hash: sha256:af97cffa4e0deab9979440da52bf68a365abef89d86910cca17c1add56898716
+hash: sha256:6b142f88c67c23f94f0ade2278886d8f38ac27160d172c5a1b49d810f5e4e109

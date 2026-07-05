@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 誣又謂雲漢為無數小星大陵鬼宿中積尸亦然天官書言星漢皆金之散氣則星漢本同類得此可以相證
-  hash: sha256:178750bb7114de533a0de324938ca1f60901842a2fc536e9910d529bfea0d206
+  text: 誣又謂雲漢為無數小星大陵鬼宿中積屍亦然天官書言星漢皆金之散氣則星漢本同類得此可以相證
+  hash: sha256:155661b99a5c7bdcaa0c724069450aa89897e2f72abaabdfc40df8729a68becc
 metadata:
   title: 欽定天文正義
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa030.xml
-hash: sha256:fb7ab6fbd45a550e3d4fb49f414516d8519a0ba072fec1bebfe3b5f2e8fa44ea
+hash: sha256:f5c399069b8b7512b03b6dba05374cf655caed0698e881a8ee9bca8bef12824d

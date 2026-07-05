@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 流星占考卷七十五風占考卷七十六雲氣占考卷七十七虹霓占考卷七十八雷電占考雨占考
-  hash: sha256:3d619fb9fb4797b29c98c4814d331d9008de80915152187b13d75b6edabf647c
+  text: 流星占考卷七十五風占考卷七十六雲氣占考卷七十七虹蜺占考卷七十八雷電占考雨占考
+  hash: sha256:ab93c699905f8a2c4433a9bbea4ca866635c8b05fae260010a9a9c6c70825fab
 metadata:
   title: 欽定天文正義
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa030.xml
-hash: sha256:5e97a3e816d7e20cf0e3aec90beb10271a65404631943f9fd253148c006b82b2
+hash: sha256:f668ec2a0bd7aa0edaec6937f5f70e25b046ac2ec5974bbf84370744437eedc4

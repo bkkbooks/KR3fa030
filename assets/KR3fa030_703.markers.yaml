@@ -27,14 +27,12 @@ markers:
   - {type: line-break, offset: 208, content: '', id: KX_12_dup275, _xml_error: duplicate-id, _xml_original_id: KX_12}
   - {type: 'tls:seg', offset: 232, content: '', id: KR3fa030_tls_001-p331.s13}
   - {type: line-break, offset: 232, content: '', id: KX_13_dup272, _xml_error: duplicate-id, _xml_original_id: KX_13}
-  - {type: substitution, offset: 233, original: 匈, replacement: 胸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3879}}
   - {type: 'tls:seg', offset: 256, content: '', id: KR3fa030_tls_001-p331.s14}
   - {type: line-break, offset: 256, content: '', id: KX_14_dup269, _xml_error: duplicate-id, _xml_original_id: KX_14}
   - {type: 'tls:seg', offset: 280, content: '', id: KR3fa030_tls_001-p331.s15}
   - {type: line-break, offset: 280, content: '', id: KX_15_dup269, _xml_error: duplicate-id, _xml_original_id: KX_15}
   - {type: 'tls:seg', offset: 304, content: '', id: KR3fa030_tls_001-p331.s16}
   - {type: line-break, offset: 304, content: '', id: KX_16_dup266, _xml_error: duplicate-id, _xml_original_id: KX_16}
-  - {type: substitution, offset: 311, original: 齋, replacement: 齊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3904}}
   - {type: 'tls:seg', offset: 328, content: '', id: KR3fa030_tls_001-p331.s17}
   - {type: line-break, offset: 328, content: '', id: KX_17_dup264, _xml_error: duplicate-id, _xml_original_id: KX_17}
   - {type: 'tls:seg', offset: 338, content: '', id: KR3fa030_tls_001-p331.s18}
@@ -46,4 +44,4 @@ markers:
   - {type: 'tls:seg', offset: 392, content: '', id: KR3fa030_tls_001-p331.s21}
   - {type: line-break, offset: 392, content: '', id: KX_21_dup239, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:a9e4941c313fb1069ffe90aa342442b2aceb4b38f7fb5f910f2d25bf0f3a8504
+hash: sha256:b225640bad75e07f353e946d9ec1a0f3f5887f55ed8c7abb88652e7e07a4b968

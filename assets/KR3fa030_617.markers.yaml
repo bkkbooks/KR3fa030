@@ -9,7 +9,6 @@ markers:
   - {type: line-break, offset: 22, content: '', id: KX_2_dup268, _xml_error: duplicate-id, _xml_original_id: KX_2}
   - {type: 'tls:seg', offset: 44, content: '', id: KR3fa030_tls_001-p290.s3}
   - {type: line-break, offset: 44, content: '', id: KX_3_dup250, _xml_error: duplicate-id, _xml_original_id: KX_3}
-  - {type: substitution, offset: 62, original: 丧, replacement: 喪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0478}}
   - {type: 'tls:seg', offset: 66, content: '', id: KR3fa030_tls_001-p290.s4}
   - {type: line-break, offset: 66, content: '', id: KX_4_dup242, _xml_error: duplicate-id, _xml_original_id: KX_4}
   - {type: 'tls:seg', offset: 87, content: '', id: KR3fa030_tls_001-p290.s5}
@@ -34,7 +33,6 @@ markers:
   - {type: line-break, offset: 244, content: '', id: KX_15_dup234, _xml_error: duplicate-id, _xml_original_id: KX_15}
   - {type: 'tls:seg', offset: 266, content: '', id: KR3fa030_tls_001-p290.s16}
   - {type: line-break, offset: 266, content: '', id: KX_16_dup231, _xml_error: duplicate-id, _xml_original_id: KX_16}
-  - {type: substitution, offset: 270, original: 丧, replacement: 喪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0478}}
   - {type: 'tls:seg', offset: 276, content: '', id: KR3fa030_tls_001-p290.s17}
   - {type: line-break, offset: 276, content: '', id: KX_17_dup229, _xml_error: duplicate-id, _xml_original_id: KX_17}
   - {type: 'tls:seg', offset: 298, content: '', id: KR3fa030_tls_001-p290.s18}
@@ -46,4 +44,4 @@ markers:
   - {type: 'tls:seg', offset: 350, content: '', id: KR3fa030_tls_001-p290.s21}
   - {type: line-break, offset: 350, content: '', id: KX_21_dup206, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:2b8d8b0ee38d7dfc432049dc09945c511ad5e8e8b019c56b2e6d00365461ad64
+hash: sha256:197e639019613311189c1a0d929117e91192386f464403bf5902512bb476e52f

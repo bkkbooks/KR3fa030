@@ -17,7 +17,6 @@ markers:
   - {type: line-break, offset: 115, content: '', id: KX_6_dup246, _xml_error: duplicate-id, _xml_original_id: KX_6}
   - {type: 'tls:seg', offset: 138, content: '', id: KR3fa030_tls_001-p303.s7}
   - {type: line-break, offset: 138, content: '', id: KX_7_dup240, _xml_error: duplicate-id, _xml_original_id: KX_7}
-  - {type: substitution, offset: 141, original: 争, replacement: 爭, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3177}}
   - {type: 'tls:seg', offset: 160, content: '', id: KR3fa030_tls_001-p303.s8}
   - {type: line-break, offset: 160, content: '', id: KX_8_dup234, _xml_error: duplicate-id, _xml_original_id: KX_8}
   - {type: 'tls:seg', offset: 183, content: '', id: KR3fa030_tls_001-p303.s9}
@@ -32,7 +31,6 @@ markers:
   - {type: line-break, offset: 274, content: '', id: KX_14_dup244, _xml_error: duplicate-id, _xml_original_id: KX_14}
   - {type: 'tls:seg', offset: 297, content: '', id: KR3fa030_tls_001-p303.s15}
   - {type: line-break, offset: 297, content: '', id: KX_15_dup244, _xml_error: duplicate-id, _xml_original_id: KX_15}
-  - {type: substitution, offset: 305, original: 参, replacement: 參, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0632}}
   - {type: 'tls:seg', offset: 311, content: '', id: KR3fa030_tls_001-p303.s16}
   - {type: line-break, offset: 311, content: '', id: KX_16_dup241, _xml_error: duplicate-id, _xml_original_id: KX_16}
   - {type: 'tls:seg', offset: 334, content: '', id: KR3fa030_tls_001-p303.s17}
@@ -46,4 +44,4 @@ markers:
   - {type: 'tls:seg', offset: 409, content: '', id: KR3fa030_tls_001-p303.s21}
   - {type: line-break, offset: 409, content: '', id: KX_21_dup215, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:7971869dd7c7080abc6376442bb3fab6e3af933749b39ee6803ce257e4326b27
+hash: sha256:265fcb3767b5748de69f9d5ed0f432dc9a17b7720bc5604b7f3f4dd0c4dc7c93

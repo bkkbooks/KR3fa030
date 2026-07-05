@@ -11,7 +11,6 @@ markers:
   - {type: line-break, offset: 32, content: '', id: KX_3_dup310, _xml_error: duplicate-id, _xml_original_id: KX_3}
   - {type: 'tls:seg', offset: 56, content: '', id: KR3fa030_tls_001-p354.s4}
   - {type: line-break, offset: 56, content: '', id: KX_4_dup302, _xml_error: duplicate-id, _xml_original_id: KX_4}
-  - {type: substitution, offset: 60, original: 糺, replacement: 糾, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0131}}
   - {type: 'tls:seg', offset: 73, content: '', id: KR3fa030_tls_001-p354.s5}
   - {type: line-break, offset: 73, content: '', id: KX_5_dup295, _xml_error: duplicate-id, _xml_original_id: KX_5}
   - {type: 'tls:seg', offset: 96, content: '', id: KR3fa030_tls_001-p354.s6}
@@ -32,7 +31,6 @@ markers:
   - {type: line-break, offset: 189, content: '', id: KX_14_dup292, _xml_error: duplicate-id, _xml_original_id: KX_14}
   - {type: 'tls:seg', offset: 195, content: '', id: KR3fa030_tls_001-p354.s15}
   - {type: line-break, offset: 195, content: '', id: KX_15_dup292, _xml_error: duplicate-id, _xml_original_id: KX_15}
-  - {type: substitution, offset: 212, original: 繋, replacement: 繫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4525}}
   - {type: 'tls:seg', offset: 215, content: '', id: KR3fa030_tls_001-p354.s16}
   - {type: line-break, offset: 215, content: '', id: KX_16_dup289, _xml_error: duplicate-id, _xml_original_id: KX_16}
   - {type: 'tls:seg', offset: 230, content: '', id: KR3fa030_tls_001-p354.s17}
@@ -46,4 +44,4 @@ markers:
   - {type: 'tls:seg', offset: 279, content: '', id: KR3fa030_tls_001-p354.s21}
   - {type: line-break, offset: 279, content: '', id: KX_21_dup262, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:23f440e79cc233350f26e123eec4bf84a10f43407cb388583a1c7fd672f76a55
+hash: sha256:d26ca27d7b9428429dcfeffc2778a0db43ae355a1999a23f39793a962935ad9a

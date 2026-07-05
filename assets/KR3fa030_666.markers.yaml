@@ -11,7 +11,6 @@ markers:
   - {type: line-break, offset: 26, content: '', id: KX_3_dup270, _xml_error: duplicate-id, _xml_original_id: KX_3}
   - {type: 'tls:seg', offset: 49, content: '', id: KR3fa030_tls_001-p313.s4}
   - {type: line-break, offset: 49, content: '', id: KX_4_dup262, _xml_error: duplicate-id, _xml_original_id: KX_4}
-  - {type: substitution, offset: 62, original: 齋, replacement: 齊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3904}}
   - {type: 'tls:seg', offset: 71, content: '', id: KR3fa030_tls_001-p313.s5}
   - {type: line-break, offset: 71, content: '', id: KX_5_dup256, _xml_error: duplicate-id, _xml_original_id: KX_5}
   - {type: 'tls:seg', offset: 94, content: '', id: KR3fa030_tls_001-p313.s6}
@@ -29,7 +28,6 @@ markers:
   - {type: line-break, offset: 164, content: '', id: KX_9_dup243, _xml_error: duplicate-id, _xml_original_id: KX_9}
   - {type: 'tls:seg', offset: 187, content: '', id: KR3fa030_tls_001-p313.s10}
   - {type: line-break, offset: 187, content: '', id: KX_10_dup236, _xml_error: duplicate-id, _xml_original_id: KX_10}
-  - {type: substitution, offset: 202, original: 觧, replacement: 解, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3270}}
   - {type: 'tls:seg', offset: 210, content: '', id: KR3fa030_tls_001-p313.s12}
   - {type: line-break, offset: 210, content: '', id: KX_12_dup259, _xml_error: duplicate-id, _xml_original_id: KX_12}
   - {type: 'tls:seg', offset: 233, content: '', id: KR3fa030_tls_001-p313.s13}
@@ -51,4 +49,4 @@ markers:
   - {type: 'tls:seg', offset: 414, content: '', id: KR3fa030_tls_001-p313.s21}
   - {type: line-break, offset: 414, content: '', id: KX_21_dup223, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:7aba17eb2fa7f671a7992dd522b709aa5ae73f29e35117d04be816a0a23b1132
+hash: sha256:9579089f4f19958ab1a0c425d45b9c7c526410131222515527dd2012d5f23427

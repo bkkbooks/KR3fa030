@@ -35,8 +35,7 @@ markers:
   - {type: line-break, offset: 247, content: '', id: KX_16_dup238, _xml_error: duplicate-id, _xml_original_id: KX_16}
   - {type: 'tls:seg', offset: 270, content: '', id: KR3fa030_tls_001-p299.s17}
   - {type: line-break, offset: 270, content: '', id: KX_17_dup236, _xml_error: duplicate-id, _xml_original_id: KX_17}
-  - {type: substitution, offset: 282, original: 丧, replacement: 喪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0478}}
   - {type: 'tls:seg', offset: 293, content: '', id: KR3fa030_tls_001-p299.s18}
   - {type: line-break, offset: 293, content: '', id: KX_18_dup231, _xml_error: duplicate-id, _xml_original_id: KX_18}
   back: []
-hash: sha256:6e4aa67d7334881eacef935b6388dae498cd3d5e59cd3a25776b0165d613ddb5
+hash: sha256:5b9dac53a610abadeb04457cdbbabcc9792f8a0d33e3543172b617cddfafa1ba

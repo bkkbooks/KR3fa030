@@ -17,7 +17,6 @@ markers:
   - {type: line-break, offset: 82, content: '', id: KX_6_dup253, _xml_error: duplicate-id, _xml_original_id: KX_6}
   - {type: 'tls:seg', offset: 88, content: '', id: KR3fa030_tls_001-p310.s7}
   - {type: line-break, offset: 88, content: '', id: KX_7_dup247, _xml_error: duplicate-id, _xml_original_id: KX_7}
-  - {type: substitution, offset: 99, original: 闘, replacement: 鬪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4441}}
   - {type: 'tls:seg', offset: 109, content: '', id: KR3fa030_tls_001-p310.s8}
   - {type: line-break, offset: 109, content: '', id: KX_8_dup241, _xml_error: duplicate-id, _xml_original_id: KX_8}
   - {type: 'tls:seg', offset: 132, content: '', id: KR3fa030_tls_001-p310.s9}
@@ -38,7 +37,6 @@ markers:
   - {type: line-break, offset: 266, content: '', id: KX_17_dup246, _xml_error: duplicate-id, _xml_original_id: KX_17}
   - {type: 'tls:seg', offset: 289, content: '', id: KR3fa030_tls_001-p310.s18}
   - {type: line-break, offset: 289, content: '', id: KX_18_dup241, _xml_error: duplicate-id, _xml_original_id: KX_18}
-  - {type: substitution, offset: 294, original: 弁, replacement: 辨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4457}}
   - {type: 'tls:seg', offset: 312, content: '', id: KR3fa030_tls_001-p310.s19}
   - {type: line-break, offset: 312, content: '', id: KX_19_dup236, _xml_error: duplicate-id, _xml_original_id: KX_19}
   - {type: 'tls:seg', offset: 329, content: '', id: KR3fa030_tls_001-p310.s20}
@@ -46,4 +44,4 @@ markers:
   - {type: 'tls:seg', offset: 352, content: '', id: KR3fa030_tls_001-p310.s21}
   - {type: line-break, offset: 352, content: '', id: KX_21_dup222, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:0cbb431b91262f0da866f884184aa065583c888657fe577e3df76942be7fcd76
+hash: sha256:47c66b2fa9bdd2e66912491b435fd35069943e7cc2f5735ee86d013cc4ccbfaa
