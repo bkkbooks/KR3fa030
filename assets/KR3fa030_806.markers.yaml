@@ -51,7 +51,8 @@ markers:
   - {type: line-break, offset: 256, content: '', id: KX_19_dup302, _xml_error: duplicate-id, _xml_original_id: KX_19}
   - {type: 'tls:seg', offset: 279, content: '', id: KR3fa030_tls_001-p382.s20}
   - {type: line-break, offset: 279, content: '', id: KX_20_dup297, _xml_error: duplicate-id, _xml_original_id: KX_20}
+  - {type: substitution, offset: 285, original: 禄, replacement: 祿, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20754}}
   - {type: 'tls:seg', offset: 302, content: '', id: KR3fa030_tls_001-p382.s21}
   - {type: line-break, offset: 302, content: '', id: KX_21_dup288, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:cdebeef10899e87d431e5954576dbb6e9661adbf26bbe26f9953786f638f3687
+hash: sha256:33b3cdc297d1d440a78bc060605f3222dfb7d7cfd3b9176b706ad39e31992b27

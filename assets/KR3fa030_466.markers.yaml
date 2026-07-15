@@ -43,5 +43,6 @@ markers:
   - {type: line-break, offset: 214, content: '', id: KX_20_dup153, _xml_error: duplicate-id, _xml_original_id: KX_20}
   - {type: 'tls:seg', offset: 238, content: '', id: KR3fa030_tls_001-p218.s21}
   - {type: line-break, offset: 238, content: '', id: KX_21_dup145, _xml_error: duplicate-id, _xml_original_id: KX_21}
+  - {type: substitution, offset: 242, original: 滛, replacement: 淫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17365}}
   back: []
-hash: sha256:d5f295e84ee65d9da6ae3fa127067972025cf495d0bb5e4a81a0fbd2b447dbfe
+hash: sha256:c49ebcc0e52d49b064852433cd41ef2da049f8009e251cd1b73bbbe8eb54ec2f

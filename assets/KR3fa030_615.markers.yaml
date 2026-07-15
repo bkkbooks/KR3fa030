@@ -15,6 +15,7 @@ markers:
   - {type: line-break, offset: 62, content: '', id: KX_5_dup235, _xml_error: duplicate-id, _xml_original_id: KX_5}
   - {type: 'tls:seg', offset: 84, content: '', id: KR3fa030_tls_001-p289.s6}
   - {type: line-break, offset: 84, content: '', id: KX_6_dup234, _xml_error: duplicate-id, _xml_original_id: KX_6}
+  - {type: substitution, offset: 95, original: 丧, replacement: 喪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16664}}
   - {type: 'tls:seg', offset: 96, content: '', id: KR3fa030_tls_001-p289.s7}
   - {type: line-break, offset: 96, content: '', id: KX_7_dup228, _xml_error: duplicate-id, _xml_original_id: KX_7}
   - {type: 'tls:seg', offset: 118, content: '', id: KR3fa030_tls_001-p289.s8}
@@ -29,6 +30,7 @@ markers:
   - {type: line-break, offset: 176, content: '', id: KX_13_dup235, _xml_error: duplicate-id, _xml_original_id: KX_13}
   - {type: 'tls:seg', offset: 182, content: '', id: KR3fa030_tls_001-p289.s14}
   - {type: line-break, offset: 182, content: '', id: KX_14_dup232, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: substitution, offset: 197, original: 丧, replacement: 喪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16664}}
   - {type: 'tls:seg', offset: 204, content: '', id: KR3fa030_tls_001-p289.s15}
   - {type: line-break, offset: 204, content: '', id: KX_15_dup233, _xml_error: duplicate-id, _xml_original_id: KX_15}
   - {type: 'tls:seg', offset: 225, content: '', id: KR3fa030_tls_001-p289.s16}
@@ -43,5 +45,6 @@ markers:
   - {type: line-break, offset: 314, content: '', id: KX_20_dup214, _xml_error: duplicate-id, _xml_original_id: KX_20}
   - {type: 'tls:seg', offset: 336, content: '', id: KR3fa030_tls_001-p289.s21}
   - {type: line-break, offset: 336, content: '', id: KX_21_dup205, _xml_error: duplicate-id, _xml_original_id: KX_21}
+  - {type: substitution, offset: 338, original: 弁, replacement: 辨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20737}}
   back: []
-hash: sha256:77a6484cde2adb4d07c37e4d7d5946eb86e135e53fca2692598d9bc3ea50cb16
+hash: sha256:5176bea260e9101a8a5f732be39f28a7e4136c919eaea7f60a416849f99c90f5

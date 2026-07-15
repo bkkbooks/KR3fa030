@@ -22,6 +22,8 @@ markers:
   - {type: line-break, offset: 158, content: '', id: KX_8_dup40, _xml_error: duplicate-id, _xml_original_id: KX_8}
   - {type: 'tls:seg', offset: 181, content: '', id: KR3fa030_tls_001-p59.s9}
   - {type: line-break, offset: 181, content: '', id: KX_9_dup40, _xml_error: duplicate-id, _xml_original_id: KX_9}
+  - {type: substitution, offset: 194, original: 䑓, replacement: 臺, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20173}}
+  - {type: substitution, offset: 201, original: 秘, replacement: 祕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20732}}
   - {type: 'tls:seg', offset: 203, content: '', id: KR3fa030_tls_001-p59.s10}
   - {type: line-break, offset: 203, content: '', id: KX_10_dup39, _xml_error: duplicate-id, _xml_original_id: KX_10}
   - {type: 'tls:seg', offset: 225, content: '', id: KR3fa030_tls_001-p59.s12}
@@ -36,6 +38,7 @@ markers:
   - {type: line-break, offset: 313, content: '', id: KX_16_dup41, _xml_error: duplicate-id, _xml_original_id: KX_16}
   - {type: 'tls:seg', offset: 334, content: '', id: KR3fa030_tls_001-p59.s17}
   - {type: line-break, offset: 334, content: '', id: KX_17_dup39, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  - {type: substitution, offset: 350, original: 䑓, replacement: 臺, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20173}}
   - {type: 'tls:seg', offset: 355, content: '', id: KR3fa030_tls_001-p59.s18}
   - {type: line-break, offset: 355, content: '', id: KX_18_dup38, _xml_error: duplicate-id, _xml_original_id: KX_18}
   - {type: 'tls:seg', offset: 376, content: '', id: KR3fa030_tls_001-p59.s19}
@@ -46,4 +49,4 @@ markers:
   - {type: line-break, offset: 420, content: '', id: KX_21_dup36, _xml_error: duplicate-id, _xml_original_id: KX_21}
   - {type: punctuation, offset: 428, content: □, id: KR3fa030_tls_139-bkkpn2}
   back: []
-hash: sha256:3b6678f894b84a52fe13bd87d9631efd98143b28b88c189d08bfd12193f51ed1
+hash: sha256:b79d7ba6620b4b81f53d985aef3e50acbd560c234b290021623bde8e8002d678

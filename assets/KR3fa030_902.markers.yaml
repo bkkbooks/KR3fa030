@@ -9,6 +9,7 @@ markers:
   - {type: line-break, offset: 16, content: '', id: KX_2_dup407, _xml_error: duplicate-id, _xml_original_id: KX_2}
   - {type: 'tls:seg', offset: 22, content: '', id: KR3fa030_tls_001-p429.s3}
   - {type: line-break, offset: 22, content: '', id: KX_3_dup382, _xml_error: duplicate-id, _xml_original_id: KX_3}
+  - {type: substitution, offset: 40, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'tls:seg', offset: 42, content: '', id: KR3fa030_tls_001-p429.s4}
   - {type: line-break, offset: 42, content: '', id: KX_4_dup374, _xml_error: duplicate-id, _xml_original_id: KX_4}
   - {type: 'tls:seg', offset: 60, content: '', id: KR3fa030_tls_001-p429.s5}
@@ -37,6 +38,7 @@ markers:
   - {type: line-break, offset: 245, content: '', id: KX_17_dup357, _xml_error: duplicate-id, _xml_original_id: KX_17}
   - {type: 'tls:seg', offset: 257, content: '', id: KR3fa030_tls_001-p429.s18}
   - {type: line-break, offset: 257, content: '', id: KX_18_dup352, _xml_error: duplicate-id, _xml_original_id: KX_18}
+  - {type: substitution, offset: 271, original: 徃, replacement: 往, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16735}}
   - {type: 'tls:seg', offset: 278, content: '', id: KR3fa030_tls_001-p429.s19}
   - {type: line-break, offset: 278, content: '', id: KX_19_dup346, _xml_error: duplicate-id, _xml_original_id: KX_19}
   - {type: 'tls:seg', offset: 284, content: '', id: KR3fa030_tls_001-p429.s20}
@@ -44,4 +46,4 @@ markers:
   - {type: 'tls:seg', offset: 308, content: '', id: KR3fa030_tls_001-p429.s21}
   - {type: line-break, offset: 308, content: '', id: KX_21_dup332, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:8a4352fc78bdfee5296a991260eb920a7d0300c2bcef9650732c9e3af8fcca17
+hash: sha256:01e91f03a58ec7da8be49a430de9c33de3cfa7885a74b9aeafa3259cae3e9dcd

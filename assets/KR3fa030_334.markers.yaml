@@ -21,6 +21,7 @@ markers:
   - {type: line-break, offset: 137, content: '', id: KX_6_dup114, _xml_error: duplicate-id, _xml_original_id: KX_6}
   - {type: 'tls:seg', offset: 161, content: '', id: KR3fa030_tls_001-p155.s7}
   - {type: line-break, offset: 161, content: '', id: KX_7_dup110, _xml_error: duplicate-id, _xml_original_id: KX_7}
+  - {type: substitution, offset: 172, original: 盃, replacement: 杯, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16657}}
   - {type: 'tls:seg', offset: 185, content: '', id: KR3fa030_tls_001-p155.s8}
   - {type: line-break, offset: 185, content: '', id: KX_8_dup106, _xml_error: duplicate-id, _xml_original_id: KX_8}
   - {type: 'tls:seg', offset: 209, content: '', id: KR3fa030_tls_001-p155.s9}
@@ -44,9 +45,11 @@ markers:
   - {type: line-break, offset: 379, content: '', id: KX_18_dup113, _xml_error: duplicate-id, _xml_original_id: KX_18}
   - {type: 'tls:seg', offset: 401, content: '', id: KR3fa030_tls_001-p155.s19}
   - {type: line-break, offset: 401, content: '', id: KX_19_dup109, _xml_error: duplicate-id, _xml_original_id: KX_19}
+  - {type: substitution, offset: 415, original: 牴, replacement: 抵, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16646}}
+  - {type: substitution, offset: 416, original: 啎, replacement: 忤, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17927}}
   - {type: 'tls:seg', offset: 423, content: '', id: KR3fa030_tls_001-p155.s20}
   - {type: line-break, offset: 423, content: '', id: KX_20_dup105, _xml_error: duplicate-id, _xml_original_id: KX_20}
   - {type: 'tls:seg', offset: 445, content: '', id: KR3fa030_tls_001-p155.s21}
   - {type: line-break, offset: 445, content: '', id: KX_21_dup99, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:1f83581b477789c3f2b10695172524132f70424419c8e035898c642444245bca
+hash: sha256:9fbebcf26af37fcc895bfb3884b319e89445d225ecc793995d5911055efa8206

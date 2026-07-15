@@ -14,6 +14,7 @@ markers:
   - {type: punctuation, offset: 61, content: □, id: KR3fa030_tls_157-bkkpn1}
   - {type: 'tls:seg', offset: 65, content: '', id: KR3fa030_tls_001-p68.s15}
   - {type: line-break, offset: 65, content: '', id: KX_15_dup47, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: substitution, offset: 86, original: 縂, replacement: 總, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19896}}
   - {type: 'tls:seg', offset: 87, content: '', id: KR3fa030_tls_001-p68.s16}
   - {type: line-break, offset: 87, content: '', id: KX_16_dup46, _xml_error: duplicate-id, _xml_original_id: KX_16}
   - {type: punctuation, offset: 89, content: □, id: KR3fa030_tls_157-bkkpn2}
@@ -24,10 +25,11 @@ markers:
   - {type: line-break, offset: 128, content: '', id: KX_18_dup42, _xml_error: duplicate-id, _xml_original_id: KX_18}
   - {type: 'tls:seg', offset: 150, content: '', id: KR3fa030_tls_001-p68.s19}
   - {type: line-break, offset: 150, content: '', id: KX_19_dup41, _xml_error: duplicate-id, _xml_original_id: KX_19}
+  - {type: substitution, offset: 170, original: 騐, replacement: 驗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17258}}
   - {type: 'tls:seg', offset: 171, content: '', id: KR3fa030_tls_001-p68.s20}
   - {type: line-break, offset: 171, content: '', id: KX_20_dup41, _xml_error: duplicate-id, _xml_original_id: KX_20}
   - {type: punctuation, offset: 177, content: □, id: KR3fa030_tls_157-bkkpn4}
   - {type: 'tls:seg', offset: 188, content: '', id: KR3fa030_tls_001-p68.s21}
   - {type: line-break, offset: 188, content: '', id: KX_21_dup39, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:9a22840796952b4b8ae4a69409c49e2dfabb6e5b6d93cbe56b9e8abfbf3475d3
+hash: sha256:04f98cb9888502debb62738763800455df8001a935cb89bc164192b808462974

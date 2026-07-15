@@ -7,12 +7,17 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KX_1_dup305, _xml_error: duplicate-id, _xml_original_id: KX_1}
   - {type: 'tls:seg', offset: 6, content: '', id: KR3fa030_tls_001-p325.s2}
   - {type: line-break, offset: 6, content: '', id: KX_2_dup303, _xml_error: duplicate-id, _xml_original_id: KX_2}
+  - {type: substitution, offset: 18, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
+  - {type: substitution, offset: 19, original: 丧, replacement: 喪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16664}}
   - {type: 'tls:seg', offset: 20, content: '', id: KR3fa030_tls_001-p325.s3}
   - {type: line-break, offset: 20, content: '', id: KX_3_dup281, _xml_error: duplicate-id, _xml_original_id: KX_3}
+  - {type: substitution, offset: 27, original: 鷄, replacement: 雞, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19847}}
   - {type: 'tls:seg', offset: 44, content: '', id: KR3fa030_tls_001-p325.s4}
   - {type: line-break, offset: 44, content: '', id: KX_4_dup273, _xml_error: duplicate-id, _xml_original_id: KX_4}
   - {type: 'tls:seg', offset: 68, content: '', id: KR3fa030_tls_001-p325.s5}
   - {type: line-break, offset: 68, content: '', id: KX_5_dup266, _xml_error: duplicate-id, _xml_original_id: KX_5}
+  - {type: substitution, offset: 83, original: 盃, replacement: 杯, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16657}}
+  - {type: substitution, offset: 84, original: 椀, replacement: 碗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17575}}
   - {type: 'tls:seg', offset: 92, content: '', id: KR3fa030_tls_001-p325.s6}
   - {type: line-break, offset: 92, content: '', id: KX_6_dup265, _xml_error: duplicate-id, _xml_original_id: KX_6}
   - {type: 'tls:seg', offset: 116, content: '', id: KR3fa030_tls_001-p325.s7}
@@ -33,6 +38,7 @@ markers:
   - {type: line-break, offset: 284, content: '', id: KX_15_dup263, _xml_error: duplicate-id, _xml_original_id: KX_15}
   - {type: 'tls:seg', offset: 308, content: '', id: KR3fa030_tls_001-p325.s16}
   - {type: line-break, offset: 308, content: '', id: KX_16_dup260, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: substitution, offset: 330, original: 丧, replacement: 喪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16664}}
   - {type: 'tls:seg', offset: 332, content: '', id: KR3fa030_tls_001-p325.s17}
   - {type: line-break, offset: 332, content: '', id: KX_17_dup258, _xml_error: duplicate-id, _xml_original_id: KX_17}
   - {type: 'tls:seg', offset: 347, content: '', id: KR3fa030_tls_001-p325.s18}
@@ -43,5 +49,6 @@ markers:
   - {type: line-break, offset: 373, content: '', id: KX_20_dup242, _xml_error: duplicate-id, _xml_original_id: KX_20}
   - {type: 'tls:seg', offset: 392, content: '', id: KR3fa030_tls_001-p325.s21}
   - {type: line-break, offset: 392, content: '', id: KX_21_dup233, _xml_error: duplicate-id, _xml_original_id: KX_21}
+  - {type: substitution, offset: 415, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   back: []
-hash: sha256:1d53a39c4c6f50010c9a18df8126ad2ad7469bdfb9172f3e0d270aef9b3cd54a
+hash: sha256:d39f318890ca923091cba6f1ad090dd191668b9ccb233efa28570d22f9d1c6d0

@@ -7,6 +7,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KX_1_dup355, _xml_error: duplicate-id, _xml_original_id: KX_1}
   - {type: 'tls:seg', offset: 7, content: '', id: KR3fa030_tls_001-p376.s2}
   - {type: line-break, offset: 7, content: '', id: KX_2_dup354, _xml_error: duplicate-id, _xml_original_id: KX_2}
+  - {type: substitution, offset: 19, original: 丧, replacement: 喪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16664}}
   - {type: 'tls:seg', offset: 30, content: '', id: KR3fa030_tls_001-p376.s3}
   - {type: line-break, offset: 30, content: '', id: KX_3_dup331, _xml_error: duplicate-id, _xml_original_id: KX_3}
   - {type: 'tls:seg', offset: 36, content: '', id: KR3fa030_tls_001-p376.s4}
@@ -17,6 +18,7 @@ markers:
   - {type: line-break, offset: 82, content: '', id: KX_6_dup315, _xml_error: duplicate-id, _xml_original_id: KX_6}
   - {type: 'tls:seg', offset: 105, content: '', id: KR3fa030_tls_001-p376.s7}
   - {type: line-break, offset: 105, content: '', id: KX_7_dup309, _xml_error: duplicate-id, _xml_original_id: KX_7}
+  - {type: substitution, offset: 121, original: 椀, replacement: 碗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17575}}
   - {type: 'tls:seg', offset: 128, content: '', id: KR3fa030_tls_001-p376.s8}
   - {type: line-break, offset: 128, content: '', id: KX_8_dup303, _xml_error: duplicate-id, _xml_original_id: KX_8}
   - {type: 'tls:seg', offset: 148, content: '', id: KR3fa030_tls_001-p376.s9}
@@ -44,4 +46,4 @@ markers:
   - {type: 'tls:seg', offset: 328, content: '', id: KR3fa030_tls_001-p376.s21}
   - {type: line-break, offset: 328, content: '', id: KX_21_dup282, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:feb5f33252da712461dcd3d885e7f2d51c380ceab04185a5fe649705999ad3a2
+hash: sha256:ae5c74e5f1281b65bddb0cb3ecfaffae7498df6f6a42fa5e178ed0f262f230e4

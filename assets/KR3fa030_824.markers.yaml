@@ -5,10 +5,13 @@ markers:
   body:
   - {type: 'tls:seg', offset: 0, content: '', id: KR3fa030_tls_001-p391.s1}
   - {type: line-break, offset: 0, content: '', id: KX_1_dup370, _xml_error: duplicate-id, _xml_original_id: KX_1}
+  - {type: substitution, offset: 8, original: 丧, replacement: 喪, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16664}}
   - {type: 'tls:seg', offset: 13, content: '', id: KR3fa030_tls_001-p391.s2}
   - {type: line-break, offset: 13, content: '', id: KX_2_dup369, _xml_error: duplicate-id, _xml_original_id: KX_2}
+  - {type: substitution, offset: 32, original: 盖, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17353}}
   - {type: 'tls:seg', offset: 36, content: '', id: KR3fa030_tls_001-p391.s3}
   - {type: line-break, offset: 36, content: '', id: KX_3_dup346, _xml_error: duplicate-id, _xml_original_id: KX_3}
+  - {type: substitution, offset: 43, original: 饑, replacement: 飢, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16274}}
   - {type: 'tls:seg', offset: 48, content: '', id: KR3fa030_tls_001-p391.s4}
   - {type: line-break, offset: 48, content: '', id: KX_4_dup338, _xml_error: duplicate-id, _xml_original_id: KX_4}
   - {type: 'tls:seg', offset: 50, content: '', id: KR3fa030_tls_001-p391.s5}
@@ -44,4 +47,4 @@ markers:
   - {type: 'tls:seg', offset: 305, content: '', id: KR3fa030_tls_001-p391.s21}
   - {type: line-break, offset: 305, content: '', id: KX_21_dup297, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:8cfbd3f8ec76fd93e3e5f1547e901c6dfd250aca4aa48f86046ed89fa9ae8276
+hash: sha256:29cf6388706ea81efcbb6c55b48283549068ec25b2a4cb288f88fbf6238144be

@@ -9,6 +9,7 @@ markers:
   - {type: line-break, offset: 24, content: '', id: KX_2_dup101, _xml_error: duplicate-id, _xml_original_id: KX_2}
   - {type: 'tls:seg', offset: 30, content: '', id: KR3fa030_tls_001-p122.s3}
   - {type: line-break, offset: 30, content: '', id: KX_3_dup95, _xml_error: duplicate-id, _xml_original_id: KX_3}
+  - {type: substitution, offset: 30, original: 𪔀, replacement: 鱉, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-6390}}
   - {type: 'tls:seg', offset: 54, content: '', id: KR3fa030_tls_001-p122.s4}
   - {type: line-break, offset: 54, content: '', id: KX_4_dup88, _xml_error: duplicate-id, _xml_original_id: KX_4}
   - {type: 'tls:seg', offset: 59, content: '', id: KR3fa030_tls_001-p122.s5}
@@ -21,6 +22,7 @@ markers:
   - {type: line-break, offset: 111, content: '', id: KX_8_dup76, _xml_error: duplicate-id, _xml_original_id: KX_8}
   - {type: 'tls:seg', offset: 134, content: '', id: KR3fa030_tls_001-p122.s9}
   - {type: line-break, offset: 134, content: '', id: KX_9_dup76, _xml_error: duplicate-id, _xml_original_id: KX_9}
+  - {type: substitution, offset: 135, original: 弁, replacement: 辨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20737}}
   - {type: 'tls:seg', offset: 158, content: '', id: KR3fa030_tls_001-p122.s10}
   - {type: line-break, offset: 158, content: '', id: KX_10_dup69, _xml_error: duplicate-id, _xml_original_id: KX_10}
   - {type: 'tls:seg', offset: 182, content: '', id: KR3fa030_tls_001-p122.s12}
@@ -48,4 +50,4 @@ markers:
   - {type: 'tls:seg', offset: 338, content: '', id: KR3fa030_tls_001-p122.s21}
   - {type: line-break, offset: 338, content: '', id: KX_21_dup69, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:8d57bd146ea7b0b230ed80e141b37098b0b207016442fafea3a3581927cc9d7a
+hash: sha256:fdc5edd34f0d17cabb7ea2475f9dac62440be0df3016dc7da27b5e44a763706c

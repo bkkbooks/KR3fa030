@@ -7,6 +7,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KX_1_dup411, _xml_error: duplicate-id, _xml_original_id: KX_1}
   - {type: 'tls:seg', offset: 3, content: '', id: KR3fa030_tls_001-p435.s2}
   - {type: line-break, offset: 3, content: '', id: KX_2_dup413, _xml_error: duplicate-id, _xml_original_id: KX_2}
+  - {type: substitution, offset: 9, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: 'tls:seg', offset: 27, content: '', id: KR3fa030_tls_001-p435.s3}
   - {type: line-break, offset: 27, content: '', id: KX_3_dup387, _xml_error: duplicate-id, _xml_original_id: KX_3}
   - {type: 'tls:seg', offset: 51, content: '', id: KR3fa030_tls_001-p435.s4}
@@ -35,6 +36,7 @@ markers:
   - {type: line-break, offset: 260, content: '', id: KX_16_dup364, _xml_error: duplicate-id, _xml_original_id: KX_16}
   - {type: 'tls:seg', offset: 266, content: '', id: KR3fa030_tls_001-p435.s17}
   - {type: line-break, offset: 266, content: '', id: KX_17_dup362, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  - {type: substitution, offset: 266, original: 晋, replacement: 晉, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17094}}
   - {type: 'tls:seg', offset: 289, content: '', id: KR3fa030_tls_001-p435.s18}
   - {type: line-break, offset: 289, content: '', id: KX_18_dup357, _xml_error: duplicate-id, _xml_original_id: KX_18}
   - {type: 'tls:seg', offset: 311, content: '', id: KR3fa030_tls_001-p435.s19}
@@ -44,4 +46,4 @@ markers:
   - {type: 'tls:seg', offset: 342, content: '', id: KR3fa030_tls_001-p435.s21}
   - {type: line-break, offset: 342, content: '', id: KX_21_dup336, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:8b5ba3b5823fb5105c8a4ee2ad3ce49f567283c44e4bc9678475eadeed461a7f
+hash: sha256:5aa21890bced88ff5713bfe201af089e63b6bb781ea41e61ad3e2b294d8279c3

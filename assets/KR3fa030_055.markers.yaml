@@ -7,6 +7,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KX_1_dup16, _xml_error: duplicate-id, _xml_original_id: KX_1}
   - {type: 'tls:seg', offset: 3, content: '', id: KR3fa030_tls_001-p18.s12}
   - {type: line-break, offset: 3, content: '', id: KX_12_dup16, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: substitution, offset: 18, original: 为, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16219}}
   - {type: 'tls:seg', offset: 29, content: '', id: KR3fa030_tls_001-p18.s13}
   - {type: line-break, offset: 29, content: '', id: KX_13_dup16, _xml_error: duplicate-id, _xml_original_id: KX_13}
   - {type: 'tls:seg', offset: 55, content: '', id: KR3fa030_tls_001-p18.s14}
@@ -17,6 +18,7 @@ markers:
   - {type: line-break, offset: 107, content: '', id: KX_16_dup16, _xml_error: duplicate-id, _xml_original_id: KX_16}
   - {type: 'tls:seg', offset: 133, content: '', id: KR3fa030_tls_001-p18.s17}
   - {type: line-break, offset: 133, content: '', id: KX_17_dup16, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  - {type: substitution, offset: 133, original: 跡, replacement: 迹, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16987}}
   - {type: 'tls:seg', offset: 159, content: '', id: KR3fa030_tls_001-p18.s18}
   - {type: line-break, offset: 159, content: '', id: KX_18_dup16, _xml_error: duplicate-id, _xml_original_id: KX_18}
   - {type: 'tls:seg', offset: 185, content: '', id: KR3fa030_tls_001-p18.s19}
@@ -26,4 +28,4 @@ markers:
   - {type: 'tls:seg', offset: 237, content: '', id: KR3fa030_tls_001-p18.s21}
   - {type: line-break, offset: 237, content: '', id: KX_21_dup14, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:a5e212156c9be1490d8734a2451dffeb7d95f238c1ed8036bc81c3656191bf64
+hash: sha256:12eb320c3780104c0044ec008790d95aef4319e67e41ec4326fef806b983551e

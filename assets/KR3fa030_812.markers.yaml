@@ -41,7 +41,8 @@ markers:
   - {type: line-break, offset: 247, content: '', id: KX_19_dup305, _xml_error: duplicate-id, _xml_original_id: KX_19}
   - {type: 'tls:seg', offset: 268, content: '', id: KR3fa030_tls_001-p385.s20}
   - {type: line-break, offset: 268, content: '', id: KX_20_dup300, _xml_error: duplicate-id, _xml_original_id: KX_20}
+  - {type: substitution, offset: 278, original: 奸, replacement: 姦, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16421}}
   - {type: 'tls:seg', offset: 283, content: '', id: KR3fa030_tls_001-p385.s21}
   - {type: line-break, offset: 283, content: '', id: KX_21_dup291, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:47a3bc0cdc4265ca5845bced81144c68ca44b104237945c5ba66ca85ffa8f0aa
+hash: sha256:65ed916d57220542526571c8d955e578f694046dc1471d48876faea32af1c3cf

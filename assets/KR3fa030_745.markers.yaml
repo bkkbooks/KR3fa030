@@ -13,6 +13,7 @@ markers:
   - {type: line-break, offset: 34, content: '', id: KX_4_dup300, _xml_error: duplicate-id, _xml_original_id: KX_4}
   - {type: 'tls:seg', offset: 58, content: '', id: KR3fa030_tls_001-p352.s5}
   - {type: line-break, offset: 58, content: '', id: KX_5_dup293, _xml_error: duplicate-id, _xml_original_id: KX_5}
+  - {type: substitution, offset: 72, original: 繋, replacement: 繫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20805}}
   - {type: 'tls:seg', offset: 78, content: '', id: KR3fa030_tls_001-p352.s6}
   - {type: line-break, offset: 78, content: '', id: KX_6_dup292, _xml_error: duplicate-id, _xml_original_id: KX_6}
   - {type: 'tls:seg', offset: 101, content: '', id: KR3fa030_tls_001-p352.s7}
@@ -27,6 +28,7 @@ markers:
   - {type: line-break, offset: 152, content: '', id: KX_12_dup296, _xml_error: duplicate-id, _xml_original_id: KX_12}
   - {type: 'tls:seg', offset: 176, content: '', id: KR3fa030_tls_001-p352.s13}
   - {type: line-break, offset: 176, content: '', id: KX_13_dup293, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: substitution, offset: 182, original: 繋, replacement: 繫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20805}}
   - {type: 'tls:seg', offset: 200, content: '', id: KR3fa030_tls_001-p352.s14}
   - {type: line-break, offset: 200, content: '', id: KX_14_dup290, _xml_error: duplicate-id, _xml_original_id: KX_14}
   - {type: 'tls:seg', offset: 224, content: '', id: KR3fa030_tls_001-p352.s15}
@@ -44,4 +46,4 @@ markers:
   - {type: 'tls:seg', offset: 302, content: '', id: KR3fa030_tls_001-p352.s21}
   - {type: line-break, offset: 302, content: '', id: KX_21_dup260, _xml_error: duplicate-id, _xml_original_id: KX_21}
   back: []
-hash: sha256:b0c3c1a476760cf185844b4061f1aae8f638c4b8d1ade69748057d157b2f1022
+hash: sha256:3f6d02ed1d68681a056e59bfa0e9109676b9cbcdd6ebc4cf33c04e5003c1b7f3
